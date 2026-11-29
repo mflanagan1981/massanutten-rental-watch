@@ -1,16 +1,20 @@
 # Massanutten Rental Watch: daily report
 
-Updated Saturday, November 28, 2026, 6:50 AM Eastern.
+Updated Sunday, November 29, 2026, 6:49 AM Eastern.
 
-**Nothing new since yesterday.**
+**1 new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Write the Board of Supervisors and the Planning Commission before December 1. Write by Tue Dec 1, in 3 days. Send a short, personal note to all five supervisors and to the Planning Commission before their joint session on the rental zoning draft. Write this weekend or by November 30. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+New:
+- Board of Supervisors strategic planning work session (no rental item). Thursday, December 3, 8:00 AM. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738
+
+Main action: Write the Board of Supervisors and the Planning Commission before December 1. Write by Tue Dec 1, in 2 days. Send a short, personal note to all five supervisors and to the Planning Commission before their joint session on the rental zoning draft. Write this weekend or by November 30. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
 - Planning Commission. Tuesday, December 1, 6:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12012026-988
 - Joint work session on the short-term rental zoning rules (Board of Supervisors and Planning Commission). Tuesday, December 1, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter
+- Board of Supervisors strategic planning work session (no rental item). Thursday, December 3, 8:00 AM. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738
 - Board of Supervisors. Wednesday, December 9, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter
 
 Found in the last 30 days:

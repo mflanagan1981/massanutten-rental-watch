@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Saturday, November 28, 2026, 6:50 AM Eastern",
-  "updated_date": "2026-11-28",
+  "updated": "Sunday, November 29, 2026, 6:49 AM Eastern",
+  "updated_date": "2026-11-29",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -117,6 +117,16 @@
           "new": false
         },
         {
+          "id": "county-bos-strategic-2026-12-03",
+          "side": "County",
+          "date": "2026-12-03",
+          "time": "8:00 AM",
+          "title": "Board of Supervisors strategic planning work session (no rental item)",
+          "detail": "8 AM to 2 PM at Rockingham Park at the Crossroads. The County's public notice does not mention short-term rentals.",
+          "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738",
+          "new": true
+        },
+        {
           "id": "county-bos-2026-12-09",
           "side": "County",
           "date": "2026-12-09",
@@ -124,15 +134,6 @@
           "title": "Board of Supervisors",
           "detail": "On the county calendar: 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. No agenda is posted yet. County staff have said proposed Chapter 9 permit changes are intended to be adopted at the Board's 6 PM session that evening. They include moving the permit deadline from December 31, 2026 to April 1, 2027, and letting the health department's approved septic capacity set occupancy for homes on septic. Until the Board votes, December 31 is the deadline.",
           "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
-          "new": false
-        },
-        {
-          "id": "county-permit-deadline",
-          "side": "County",
-          "date": "2026-12-31",
-          "title": "Existing short-term rentals must apply for a county permit",
-          "detail": "Set by the ordinance adopted December 10, 2025. County staff have proposed moving it to April 1, 2027, and a Board vote could come on December 9. Until the Board votes, December 31 is the deadline. December 1 is not a permit deadline.",
-          "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
           "new": false
         }
       ],
@@ -623,6 +624,16 @@
       "detail": "The calendar no longer lists the covenant task force for this date.",
       "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
       "new": false
+    },
+    {
+      "id": "county-bos-strategic-2026-12-03",
+      "side": "County",
+      "date": "2026-12-03",
+      "time": "8:00 AM",
+      "title": "Board of Supervisors strategic planning work session (no rental item)",
+      "detail": "8 AM to 2 PM at Rockingham Park at the Crossroads. The County's public notice does not mention short-term rentals.",
+      "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738",
+      "new": true
     },
     {
       "id": "assoc-firewise-2026-12-08",
