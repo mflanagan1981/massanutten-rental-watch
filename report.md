@@ -1,15 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Sunday, November 29, 2026, 6:49 AM Eastern.
+Updated Monday, November 30, 2026, 6:51 AM Eastern.
 
-**1 new since yesterday.**
+**Nothing new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-New:
-- Board of Supervisors strategic planning work session (no rental item). Thursday, December 3, 8:00 AM. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738
-
-Main action: Write the Board of Supervisors and the Planning Commission before December 1. Write by Tue Dec 1, in 2 days. Send a short, personal note to all five supervisors and to the Planning Commission before their joint session on the rental zoning draft. Write this weekend or by November 30. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Write the Board of Supervisors and the Planning Commission before December 1. Write by Tue Dec 1, tomorrow. Send a short, personal note to all five supervisors and to the Planning Commission before their joint session on the rental zoning draft. Send it today, Monday, November 30. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
 - Planning Commission. Tuesday, December 1, 6:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12012026-988
@@ -31,7 +28,6 @@ Found in the last 30 days:
 - 84 county rental permits approved, 21 in review. Thursday, November 5. https://www.rockinghamcountyva.gov/DocumentCenter/View/23485
 - County fee schedule: $200 rental permit, $250 to appeal. Tuesday, November 3. https://www.rockinghamcountyva.gov/DocumentCenter/View/23475
 - Short-term rental work session set for November 12 at 11 AM. Monday, November 2. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=736
-- Board and Planning Commission to hold a joint work session on short-term rentals November 12. Thursday, October 29. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_11042026-984
 
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 
@@ -46,7 +42,6 @@ Next 14 days and open deadlines:
 
 Found in the last 30 days:
 - Seven more covenant sections posted for comment, including assessments. Saturday, October 31. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
-- Covenant task force meeting moved to November 19. Friday, October 30. https://www.massanuttenvillage.com/community-happenings-calendar
 
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/association.html
 
