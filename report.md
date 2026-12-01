@@ -1,12 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Monday, November 30, 2026, 6:51 AM Eastern.
+Updated Tuesday, December 1, 2026, 6:53 AM Eastern.
 
-**Nothing new since yesterday.**
+**2 new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Write the Board of Supervisors and the Planning Commission before December 1. Write by Tue Dec 1, tomorrow. Send a short, personal note to all five supervisors and to the Planning Commission before their joint session on the rental zoning draft. Send it today, Monday, November 30. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Write the Board of Supervisors and the Planning Commission before December 1. Write by Tue Dec 1, today. The joint session on the rental zoning draft is today at 3 PM. If you have not written yet, send a short, personal note to all five supervisors and the Planning Commission this morning, or come in person. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
 - Planning Commission. Tuesday, December 1, 6:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12012026-988
@@ -33,15 +33,16 @@ Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 
 ## Massanutten covenants: Owners should shape the covenant rewrite
 
+New:
+- Association Board of Directors. Saturday, January 16. https://www.massanuttenvillage.com/community-happenings-calendar
+- Covenant Amendment Task Force. Thursday, January 21. https://www.massanuttenvillage.com/community-happenings-calendar
+
 Main action: Tell the association what you think of Covenants 1 and 19. Covenant 1 would ban outdoor fires without written approval. Covenant 19 adds new limits on activities, lighting, and quiet hours. Seven more sections were posted October 31, including Covenant 25 on assessments. No deadline is posted, so comments are still open. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 
 Next 14 days and open deadlines:
 - Rules Committee. Thursday, December 3. https://www.massanuttenvillage.com/community-happenings-calendar
 - Firewise meeting. Tuesday, December 8. https://www.massanuttenvillage.com/community-happenings-calendar
 - Covenant feedback deadline: not announced.
-
-Found in the last 30 days:
-- Seven more covenant sections posted for comment, including assessments. Saturday, October 31. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/association.html
 
