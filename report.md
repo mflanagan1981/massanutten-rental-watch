@@ -1,20 +1,27 @@
 # Massanutten Rental Watch: daily report
 
-Updated Tuesday, December 1, 2026, 6:53 AM Eastern.
+Updated Wednesday, December 2, 2026, 6:51 AM Eastern.
 
-**2 new since yesterday.**
+**4 new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Write the Board of Supervisors and the Planning Commission before December 1. Write by Tue Dec 1, today. The joint session on the rental zoning draft is today at 3 PM. If you have not written yet, send a short, personal note to all five supervisors and the Planning Commission this morning, or come in person. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+New:
+- Consider speaking during public comment at the December 9 Board meeting. Wednesday, December 9. https://www.rockinghamcountyva.gov/AgendaCenter
+- Board and Planning Commission put the rental zoning changes on hold. Tuesday, December 1. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
+- Three permit changes expected at the December 9 Board meeting, including an April 1 deadline. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter
+- Members leaned toward protecting existing rentals if zoning changes later; campgrounds by special use permit. Tuesday, December 1. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
+
+Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 7 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
-- Planning Commission. Tuesday, December 1, 6:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12012026-988
-- Joint work session on the short-term rental zoning rules (Board of Supervisors and Planning Commission). Tuesday, December 1, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter
 - Board of Supervisors strategic planning work session (no rental item). Thursday, December 3, 8:00 AM. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738
 - Board of Supervisors. Wednesday, December 9, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter
 
 Found in the last 30 days:
+- Board and Planning Commission put the rental zoning changes on hold. Tuesday, December 1. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
+- Three permit changes expected at the December 9 Board meeting, including an April 1 deadline. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter
+- Members leaned toward protecting existing rentals if zoning changes later; campgrounds by special use permit. Tuesday, December 1. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
 - Property owners association wrote the Board and Planning Commission about the zoning draft. Tuesday, November 24.
 - Permit deadline is still December 31; staff propose April 1, with a possible Board vote December 9. Wednesday, November 25. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
 - County reposted the December 1 notice: the session is on the rental zoning amendment. Tuesday, November 24. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
@@ -32,10 +39,6 @@ Found in the last 30 days:
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 
 ## Massanutten covenants: Owners should shape the covenant rewrite
-
-New:
-- Association Board of Directors. Saturday, January 16. https://www.massanuttenvillage.com/community-happenings-calendar
-- Covenant Amendment Task Force. Thursday, January 21. https://www.massanuttenvillage.com/community-happenings-calendar
 
 Main action: Tell the association what you think of Covenants 1 and 19. Covenant 1 would ban outdoor fires without written approval. Covenant 19 adds new limits on activities, lighting, and quiet hours. Seven more sections were posted October 31, including Covenant 25 on assessments. No deadline is posted, so comments are still open. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 

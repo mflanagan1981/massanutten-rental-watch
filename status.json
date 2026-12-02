@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Tuesday, December 1, 2026, 6:53 AM Eastern",
-  "updated_date": "2026-12-01",
+  "updated": "Wednesday, December 2, 2026, 6:51 AM Eastern",
+  "updated_date": "2026-12-02",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -12,48 +12,67 @@
     "county": {
       "name": "Rockingham County",
       "headline": "Work with rental owners, in public",
-      "lede": "Owners are asking the Board of Supervisors to treat short-term rental owners as stakeholders: talk with us, and set rental rules in public meetings with time for comment.",
+      "lede": "On December 1 the Board of Supervisors and the Planning Commission put the rental zoning changes on hold, to let the permit ordinance work for about a year first. Owners are asking the County to keep working with rental owners, in public, as it gathers that data.",
       "page": "https://mflanagan1981.github.io/massanutten-rental-watch/county.html",
       "embed": "https://mflanagan1981.github.io/massanutten-rental-watch/embed-county.html",
       "main_action": {
-        "id": "call-county-letters-2026-12-01",
+        "id": "call-county-thanks-2026-12",
         "side": "County",
-        "date": "2026-12-01",
-        "title": "Write the Board of Supervisors and the Planning Commission before December 1",
-        "short": "The joint session on the rental zoning draft is today at 3 PM. If you have not written yet, send a short, personal note to all five supervisors and the Planning Commission this morning, or come in person.",
-        "detail": "On Tuesday, December 1 the Board of Supervisors and the Planning Commission meet together to give county staff direction on the draft zoning rules for short-term rentals. Under the draft, a rental for more than 10 guests would become a recreational lodge, needing a special use permit and commercial building standards, including in R-4 districts such as Massanutten. Staff said homes permitted by the deadline would continue, but did not say whether that protection passes to a buyer. December 1 is the date to write by, not a permit deadline; the permit deadline is still December 31. Work sessions usually take no public comment, so a personal note from owners who live with these rules is the best way to be heard. Keith Sheets is the Planning Commission member for District 5, which includes Massanutten. The County does not publish email addresses for commissioners, so send your note to Community Development and ask that it be shared with all of them.",
+        "date": "2026-12-09",
+        "title": "Thank the supervisors for letting the permit ordinance work first",
+        "short": "On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work.",
+        "detail": "At the December 1 joint work session, the Board of Supervisors and the Planning Commission directed staff to put the Chapter 17 zoning changes on hold, including the recreational lodge rule and the special use permit for rentals over 10 guests. The plan is to let the Chapter 9 permit ordinance operate for about a year from the final permit deadline and gather data before revisiting zoning. A thank-you from owners now, and a willingness to help the permit program succeed, supports that approach before the Board votes on three permit changes on December 9.",
         "steps_label": "What to write",
         "steps": [
           "Say who you are: your name, your Massanutten home, and how long you have owned it.",
-          "Ask the County to leave homes in R-4 districts, such as Massanutten, out of the recreational lodge rule.",
-          "Ask the County to keep the limit the Board adopted in December 2025: two guests per bedroom, plus four.",
-          "Ask that existing homes be protected, and that the protection stay with the home when it is sold.",
-          "Ask the County to study the economic impact before acting.",
+          "Thank the Board for putting the zoning changes on hold and letting the permit ordinance work first.",
+          "Say that you have applied, or will apply, for your county permit, and that you want the program to succeed.",
+          "Ask the County to keep working with rental owners in public meetings over the coming year, as it gathers data.",
           "Keep it short, courteous, and in your own words. Letters to the County become public record.",
           "Send it to all five supervisors: Joel Hensley, District 5, which includes Massanutten, at jhensley@rockinghamcountyva.gov; Dewey Ritchie, District 1, at dritchie@rockinghamcountyva.gov; Sallie Wolfe-Garrison, District 2, at swolfe-garrison@rockinghamcountyva.gov; Matt Dale, District 3, at mdale@rockinghamcountyva.gov; and Leila Longcor, District 4, at llongcor@rockinghamcountyva.gov.",
-          "Copy Community Development at rsalatin@rockinghamcountyva.gov and dnicely@rockinghamcountyva.gov, and ask that your note be shared with every Planning Commission member, including Keith Sheets of District 5.",
-          "Send it this morning so it arrives before today's 3 PM session. You can also attend: 3 to 5 PM, Community Development Community Room, entrance C, 20 East Gay Street, Harrisonburg."
+          "Copy Community Development at rsalatin@rockinghamcountyva.gov and dnicely@rockinghamcountyva.gov, and ask that your note be shared with every Planning Commission member, including Keith Sheets of District 5, since the Commission joined the December 1 session."
         ],
         "link": "https://www.rockinghamcountyva.gov/172/Board-of-Supervisors",
         "link_label": "Board of Supervisors page",
-        "due_label": "Write by",
-        "new": false
+        "due_label": "Write before",
+        "new": true
       },
       "more_actions": [
+        {
+          "id": "call-county-speak-2026-12-09",
+          "side": "County",
+          "date": "2026-12-09",
+          "title": "Consider speaking during public comment at the December 9 Board meeting",
+          "short": "The Board is expected to vote on three permit changes on Wednesday, December 9. Owners can speak for up to three minutes during public comment.",
+          "detail": "County staff said the three Chapter 9 permit changes are expected at the Board of Supervisors meeting on Wednesday, December 9, at 6 PM at the County Administration Center, 20 East Gay Street, Harrisonburg: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. The County calendar shows the Board's day starting at 3 PM. No agenda is posted yet; check it when it appears.",
+          "steps_label": "How to take part",
+          "steps": [
+            "Watch for the December 9 agenda, which the County posts a few days ahead, and check when public comment is held.",
+            "Plan to arrive early. Each speaker has up to three minutes.",
+            "Say who you are and where your Massanutten home is.",
+            "Thank the Board for letting the permit ordinance work first, and say how the three permit changes affect your home.",
+            "Stay courteous and factual. Bring a written copy to hand in if you like.",
+            "If you cannot attend, write to the supervisors before the meeting instead."
+          ],
+          "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
+          "link_label": "County Agenda Center",
+          "due_label": "Board meeting",
+          "new": true
+        },
         {
           "id": "call-county-permit-2026-12-31",
           "side": "County",
           "date": "2026-12-31",
-          "title": "Apply for your county rental permit by December 31: a complete application is what counts",
-          "short": "Staff have proposed moving the deadline to April 1, 2027, with a Board vote possible December 9. Until the Board votes, December 31 is the deadline. December 1 is not a permit deadline.",
-          "detail": "The County permit deadline is December 31, 2026. County staff have proposed moving it to April 1, 2027. Staff are expected to bring the revised wording to the December 1 joint work session, and if there is agreement it would be advertised for a Board vote on December 9. Until the Board votes, treat December 31 as the deadline. December 1 is not a permit deadline. Every short-term rental already operating must apply. The Board's discussion on November 12 made clear that a complete application, including the fee, is what must be in by the deadline, not an approved permit. Staff said homes permitted by the deadline could continue under the draft zoning rules, while new rentals hosting more than 10 guests would need a special use permit and commercial building standards. Whether that status passes to a buyer when a home is sold was not answered.",
+          "title": "Get your county rental permit application in now: do not wait for the deadline change",
+          "short": "The Board may move the deadline to April 1 on December 9, but until it votes, December 31 is the deadline. A complete application is what counts, so apply now.",
+          "detail": "The County permit deadline is December 31, 2026. Staff said on December 1 that moving it to April 1, 2027 is expected at the Board's December 9 meeting; until the Board votes, December 31 is the deadline. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board and the Planning Commission put the zoning changes on hold to let the permit ordinance work for about a year, so the permit is now the County's main tool. Members also said they would want to protect existing rentals if zoning changes later.",
           "steps_label": "What you need",
           "steps": [
             "Download the application from the county's Short-Term Rentals page.",
-            "The form allows up to two guests per bedroom, plus four on public sewer. Under the draft, what your permit approves is what continues, so enter the occupancy you actually need, up to that limit.",
+            "The form allows up to two guests per bedroom, plus four on public sewer. Board members said they would want to protect existing rentals if zoning changes later, so enter the occupancy you actually need, up to that limit.",
             "Attach a site layout, a fire safety and evacuation plan with a diagram for each bedroom, proof of short-term rental liability insurance, and the $200 application fee.",
             "The affidavit of compliance on that page is for renewing next year, not for this application.",
-            "Apply now rather than in December. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
+            "Apply now rather than waiting for a deadline change. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
           ],
           "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
           "link_label": "County short-term rental page",
@@ -61,30 +80,11 @@
           "new": false
         },
         {
-          "id": "call-county-ws-2026-12-01",
-          "side": "County",
-          "date": "2026-12-01",
-          "title": "Before December 1, send the county your questions about the rental zoning rules",
-          "short": "The Board will take up the draft zoning rules again at a work session on Tuesday, December 1. Many basic questions went unanswered on November 12, such as whether a permit's protection passes to a buyer. Owners are gathering them into one courteous list for county staff.",
-          "detail": "On November 12 the Board heard the staff draft but took no position on it. Supervisors said they want time to think and will come back December 1 to give staff direction, and staff said the draft will not change before then. That makes the next two weeks the time for owners' questions to reach the Board and staff.",
-          "steps_label": "What to do",
-          "steps": [
-            "Add your question to the owners' combined list at the sign-up page. It goes to county staff before December 1.",
-            "Good questions are specific: does the permit's protection pass to a buyer, or to an LLC? Can a permitted home renovate or rebuild and keep its occupancy? Which commercial building standards would a new large rental have to meet?",
-            "If you write to the Board yourself, keep it short, courteous and in your own words. Massanutten is in District 5, represented by Supervisor Joel Hensley.",
-            "Come to the work session if you can: Tuesday, December 1, 3 PM, in the Community Development Meeting Room, entrance C, County Administration Center, 20 East Gay Street, Harrisonburg. The Planning Commission joins the Board for it. The room was full on November 12."
-          ],
-          "link": "https://www.diamondelevation.com/strowners",
-          "link_label": "Add your question",
-          "due_label": "Work session",
-          "new": false
-        },
-        {
           "id": "call-county-alerts",
           "side": "County",
           "title": "Get county agendas the moment they are posted",
           "short": "County agendas post only a few days before each meeting. Free email alerts tell you right away.",
-          "detail": "The county posts Board of Supervisors and Planning Commission agendas only a few days before each meeting. The next Board of Supervisors meeting is Wednesday, October 28 at 6 PM.",
+          "detail": "The county posts Board of Supervisors and Planning Commission agendas only a few days before each meeting. The next Board of Supervisors meeting is Wednesday, December 9, where three permit changes are expected.",
           "steps_label": "How to sign up",
           "steps": [
             "Sign up for the county's free email alerts and choose the Agenda Center alerts for the Board of Supervisors and the Planning Commission.",
@@ -96,26 +96,6 @@
         }
       ],
       "coming_up": [
-        {
-          "id": "county-pc-2026-12-01",
-          "side": "County",
-          "date": "2026-12-01",
-          "time": "6:00 PM",
-          "title": "Planning Commission",
-          "detail": "6 PM, 20 East Gay Street, Harrisonburg, after the separate 3 to 5 PM joint work session on the rental zoning amendment. The agenda, posted November 25, has two rezonings (Bear Crossing Townhomes and Dynamo Transport) and no short-term rental item.",
-          "link": "https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12012026-988",
-          "new": false
-        },
-        {
-          "id": "county-ws-2026-12-01",
-          "side": "County",
-          "date": "2026-12-01",
-          "time": "3:00 PM",
-          "title": "Joint work session on the short-term rental zoning rules (Board of Supervisors and Planning Commission)",
-          "detail": "3 to 5 PM in the Community Development Community Room, entrance C, County Administration Center, 20 East Gay Street, Harrisonburg, before the Planning Commission's 6 PM meeting. The county's notice, reposted November 24, says the session is to discuss the short-term rental zoning ordinance amendment; the Board will give staff direction on the Chapter 17 zoning draft, including the recreational lodge rule. Staff are also expected to bring revised wording for the permit changes, including the proposed April 1 deadline. December 1 is not a permit deadline; the deadline is still December 31. As of the morning of December 1, no agenda, staff presentation, or draft text is posted.",
-          "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
-          "new": false
-        },
         {
           "id": "county-bos-strategic-2026-12-03",
           "side": "County",
@@ -132,12 +112,48 @@
           "date": "2026-12-09",
           "time": "3:00 PM",
           "title": "Board of Supervisors",
-          "detail": "On the county calendar: 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. As of the morning of December 1, no agenda or legal notice is posted. County staff have said proposed Chapter 9 permit changes are intended to be adopted at the Board's 6 PM session that evening. They include moving the permit deadline from December 31, 2026 to April 1, 2027, and letting the health department's approved septic capacity set occupancy for homes on septic. Until the Board votes, December 31 is the deadline.",
+          "detail": "The next key date. The County calendar shows the Board's day starting at 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. Staff said at the December 1 work session that three Chapter 9 permit changes are expected at the 6 PM session: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. As of the morning of December 2, no agenda or legal notice is posted. Until the Board votes, December 31 is the deadline.",
           "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
+          "new": false
+        },
+        {
+          "id": "county-permit-deadline",
+          "side": "County",
+          "date": "2026-12-31",
+          "title": "Existing short-term rentals must apply for a county permit",
+          "detail": "Set by the ordinance adopted December 10, 2025. Staff said on December 1 that moving it to April 1, 2027 is expected at the Board's December 9 meeting. Until the Board votes, December 31 is the deadline.",
+          "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
           "new": false
         }
       ],
       "findings": [
+        {
+          "id": "county-ch17-on-hold-2026-12-01",
+          "side": "County",
+          "date": "2026-12-01",
+          "title": "Board and Planning Commission put the rental zoning changes on hold",
+          "detail": "At the December 1 joint work session, the Board of Supervisors and the Planning Commission gave staff direction to put the Chapter 17 short-term rental zoning changes on hold, including the recreational lodge rule and the special use permit line at 10 guests. Asked twice whether anyone wanted to proceed with Chapter 17, no member did. The direction is to let the Chapter 9 permit ordinance operate for about a year from the final permit deadline and gather data before revisiting zoning. The session ended well short of its scheduled two hours. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
+          "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
+          "new": true
+        },
+        {
+          "id": "county-ch9-changes-dec9-2026-12-01",
+          "side": "County",
+          "date": "2026-12-01",
+          "title": "Three permit changes expected at the December 9 Board meeting, including an April 1 deadline",
+          "detail": "Staff said three Chapter 9 changes are expected at the Board of Supervisors meeting on Wednesday, December 9, at 6 PM: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. No agenda or legal notice is posted yet. Until the Board votes, December 31 is still the deadline. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
+          "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
+          "new": true
+        },
+        {
+          "id": "county-ws-other-direction-2026-12-01",
+          "side": "County",
+          "date": "2026-12-01",
+          "title": "Members leaned toward protecting existing rentals if zoning changes later; campgrounds by special use permit",
+          "detail": "Members expressed an appetite to grandfather existing rentals, and homes already in the building permit process, if Chapter 17 is changed later; whether that would turn on a permit application or a permit issued was not fully settled. Campgrounds, hunting cabins and similar sites would be allowed by special use permit, and staff expects a zoning amendment so that a single campsite counts as a campground. A member asked staff for a written packet at the next meeting covering what was decided, what is on hold, the deadlines, and the changes compared with the 2025 ordinance. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
+          "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
+          "new": true
+        },
         {
           "id": "county-mpoa-letter-2026-11-24",
           "side": "County",
@@ -325,66 +341,66 @@
   },
   "take_action": [
     {
-      "id": "call-county-letters-2026-12-01",
+      "id": "call-county-thanks-2026-12",
       "side": "County",
-      "date": "2026-12-01",
-      "title": "Write the Board of Supervisors and the Planning Commission before December 1",
-      "short": "The joint session on the rental zoning draft is today at 3 PM. If you have not written yet, send a short, personal note to all five supervisors and the Planning Commission this morning, or come in person.",
-      "detail": "On Tuesday, December 1 the Board of Supervisors and the Planning Commission meet together to give county staff direction on the draft zoning rules for short-term rentals. Under the draft, a rental for more than 10 guests would become a recreational lodge, needing a special use permit and commercial building standards, including in R-4 districts such as Massanutten. Staff said homes permitted by the deadline would continue, but did not say whether that protection passes to a buyer. December 1 is the date to write by, not a permit deadline; the permit deadline is still December 31. Work sessions usually take no public comment, so a personal note from owners who live with these rules is the best way to be heard. Keith Sheets is the Planning Commission member for District 5, which includes Massanutten. The County does not publish email addresses for commissioners, so send your note to Community Development and ask that it be shared with all of them.",
+      "date": "2026-12-09",
+      "title": "Thank the supervisors for letting the permit ordinance work first",
+      "short": "On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work.",
+      "detail": "At the December 1 joint work session, the Board of Supervisors and the Planning Commission directed staff to put the Chapter 17 zoning changes on hold, including the recreational lodge rule and the special use permit for rentals over 10 guests. The plan is to let the Chapter 9 permit ordinance operate for about a year from the final permit deadline and gather data before revisiting zoning. A thank-you from owners now, and a willingness to help the permit program succeed, supports that approach before the Board votes on three permit changes on December 9.",
       "steps_label": "What to write",
       "steps": [
         "Say who you are: your name, your Massanutten home, and how long you have owned it.",
-        "Ask the County to leave homes in R-4 districts, such as Massanutten, out of the recreational lodge rule.",
-        "Ask the County to keep the limit the Board adopted in December 2025: two guests per bedroom, plus four.",
-        "Ask that existing homes be protected, and that the protection stay with the home when it is sold.",
-        "Ask the County to study the economic impact before acting.",
+        "Thank the Board for putting the zoning changes on hold and letting the permit ordinance work first.",
+        "Say that you have applied, or will apply, for your county permit, and that you want the program to succeed.",
+        "Ask the County to keep working with rental owners in public meetings over the coming year, as it gathers data.",
         "Keep it short, courteous, and in your own words. Letters to the County become public record.",
         "Send it to all five supervisors: Joel Hensley, District 5, which includes Massanutten, at jhensley@rockinghamcountyva.gov; Dewey Ritchie, District 1, at dritchie@rockinghamcountyva.gov; Sallie Wolfe-Garrison, District 2, at swolfe-garrison@rockinghamcountyva.gov; Matt Dale, District 3, at mdale@rockinghamcountyva.gov; and Leila Longcor, District 4, at llongcor@rockinghamcountyva.gov.",
-        "Copy Community Development at rsalatin@rockinghamcountyva.gov and dnicely@rockinghamcountyva.gov, and ask that your note be shared with every Planning Commission member, including Keith Sheets of District 5.",
-        "Send it this morning so it arrives before today's 3 PM session. You can also attend: 3 to 5 PM, Community Development Community Room, entrance C, 20 East Gay Street, Harrisonburg."
+        "Copy Community Development at rsalatin@rockinghamcountyva.gov and dnicely@rockinghamcountyva.gov, and ask that your note be shared with every Planning Commission member, including Keith Sheets of District 5, since the Commission joined the December 1 session."
       ],
       "link": "https://www.rockinghamcountyva.gov/172/Board-of-Supervisors",
       "link_label": "Board of Supervisors page",
-      "due_label": "Write by",
-      "new": false
+      "due_label": "Write before",
+      "new": true
+    },
+    {
+      "id": "call-county-speak-2026-12-09",
+      "side": "County",
+      "date": "2026-12-09",
+      "title": "Consider speaking during public comment at the December 9 Board meeting",
+      "short": "The Board is expected to vote on three permit changes on Wednesday, December 9. Owners can speak for up to three minutes during public comment.",
+      "detail": "County staff said the three Chapter 9 permit changes are expected at the Board of Supervisors meeting on Wednesday, December 9, at 6 PM at the County Administration Center, 20 East Gay Street, Harrisonburg: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. The County calendar shows the Board's day starting at 3 PM. No agenda is posted yet; check it when it appears.",
+      "steps_label": "How to take part",
+      "steps": [
+        "Watch for the December 9 agenda, which the County posts a few days ahead, and check when public comment is held.",
+        "Plan to arrive early. Each speaker has up to three minutes.",
+        "Say who you are and where your Massanutten home is.",
+        "Thank the Board for letting the permit ordinance work first, and say how the three permit changes affect your home.",
+        "Stay courteous and factual. Bring a written copy to hand in if you like.",
+        "If you cannot attend, write to the supervisors before the meeting instead."
+      ],
+      "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
+      "link_label": "County Agenda Center",
+      "due_label": "Board meeting",
+      "new": true
     },
     {
       "id": "call-county-permit-2026-12-31",
       "side": "County",
       "date": "2026-12-31",
-      "title": "Apply for your county rental permit by December 31: a complete application is what counts",
-      "short": "Staff have proposed moving the deadline to April 1, 2027, with a Board vote possible December 9. Until the Board votes, December 31 is the deadline. December 1 is not a permit deadline.",
-      "detail": "The County permit deadline is December 31, 2026. County staff have proposed moving it to April 1, 2027. Staff are expected to bring the revised wording to the December 1 joint work session, and if there is agreement it would be advertised for a Board vote on December 9. Until the Board votes, treat December 31 as the deadline. December 1 is not a permit deadline. Every short-term rental already operating must apply. The Board's discussion on November 12 made clear that a complete application, including the fee, is what must be in by the deadline, not an approved permit. Staff said homes permitted by the deadline could continue under the draft zoning rules, while new rentals hosting more than 10 guests would need a special use permit and commercial building standards. Whether that status passes to a buyer when a home is sold was not answered.",
+      "title": "Get your county rental permit application in now: do not wait for the deadline change",
+      "short": "The Board may move the deadline to April 1 on December 9, but until it votes, December 31 is the deadline. A complete application is what counts, so apply now.",
+      "detail": "The County permit deadline is December 31, 2026. Staff said on December 1 that moving it to April 1, 2027 is expected at the Board's December 9 meeting; until the Board votes, December 31 is the deadline. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board and the Planning Commission put the zoning changes on hold to let the permit ordinance work for about a year, so the permit is now the County's main tool. Members also said they would want to protect existing rentals if zoning changes later.",
       "steps_label": "What you need",
       "steps": [
         "Download the application from the county's Short-Term Rentals page.",
-        "The form allows up to two guests per bedroom, plus four on public sewer. Under the draft, what your permit approves is what continues, so enter the occupancy you actually need, up to that limit.",
+        "The form allows up to two guests per bedroom, plus four on public sewer. Board members said they would want to protect existing rentals if zoning changes later, so enter the occupancy you actually need, up to that limit.",
         "Attach a site layout, a fire safety and evacuation plan with a diagram for each bedroom, proof of short-term rental liability insurance, and the $200 application fee.",
         "The affidavit of compliance on that page is for renewing next year, not for this application.",
-        "Apply now rather than in December. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
+        "Apply now rather than waiting for a deadline change. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
       ],
       "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
       "link_label": "County short-term rental page",
       "due_label": "Deadline",
-      "new": false
-    },
-    {
-      "id": "call-county-ws-2026-12-01",
-      "side": "County",
-      "date": "2026-12-01",
-      "title": "Before December 1, send the county your questions about the rental zoning rules",
-      "short": "The Board will take up the draft zoning rules again at a work session on Tuesday, December 1. Many basic questions went unanswered on November 12, such as whether a permit's protection passes to a buyer. Owners are gathering them into one courteous list for county staff.",
-      "detail": "On November 12 the Board heard the staff draft but took no position on it. Supervisors said they want time to think and will come back December 1 to give staff direction, and staff said the draft will not change before then. That makes the next two weeks the time for owners' questions to reach the Board and staff.",
-      "steps_label": "What to do",
-      "steps": [
-        "Add your question to the owners' combined list at the sign-up page. It goes to county staff before December 1.",
-        "Good questions are specific: does the permit's protection pass to a buyer, or to an LLC? Can a permitted home renovate or rebuild and keep its occupancy? Which commercial building standards would a new large rental have to meet?",
-        "If you write to the Board yourself, keep it short, courteous and in your own words. Massanutten is in District 5, represented by Supervisor Joel Hensley.",
-        "Come to the work session if you can: Tuesday, December 1, 3 PM, in the Community Development Meeting Room, entrance C, County Administration Center, 20 East Gay Street, Harrisonburg. The Planning Commission joins the Board for it. The room was full on November 12."
-      ],
-      "link": "https://www.diamondelevation.com/strowners",
-      "link_label": "Add your question",
-      "due_label": "Work session",
       "new": false
     },
     {
@@ -411,7 +427,7 @@
       "side": "County",
       "title": "Get county agendas the moment they are posted",
       "short": "County agendas post only a few days before each meeting. Free email alerts tell you right away.",
-      "detail": "The county posts Board of Supervisors and Planning Commission agendas only a few days before each meeting. The next Board of Supervisors meeting is Wednesday, October 28 at 6 PM.",
+      "detail": "The county posts Board of Supervisors and Planning Commission agendas only a few days before each meeting. The next Board of Supervisors meeting is Wednesday, December 9, where three permit changes are expected.",
       "steps_label": "How to sign up",
       "steps": [
         "Sign up for the county's free email alerts and choose the Agenda Center alerts for the Board of Supervisors and the Planning Commission.",
@@ -423,6 +439,33 @@
     }
   ],
   "key_findings_last_30_days": [
+    {
+      "id": "county-ch17-on-hold-2026-12-01",
+      "side": "County",
+      "date": "2026-12-01",
+      "title": "Board and Planning Commission put the rental zoning changes on hold",
+      "detail": "At the December 1 joint work session, the Board of Supervisors and the Planning Commission gave staff direction to put the Chapter 17 short-term rental zoning changes on hold, including the recreational lodge rule and the special use permit line at 10 guests. Asked twice whether anyone wanted to proceed with Chapter 17, no member did. The direction is to let the Chapter 9 permit ordinance operate for about a year from the final permit deadline and gather data before revisiting zoning. The session ended well short of its scheduled two hours. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
+      "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
+      "new": true
+    },
+    {
+      "id": "county-ch9-changes-dec9-2026-12-01",
+      "side": "County",
+      "date": "2026-12-01",
+      "title": "Three permit changes expected at the December 9 Board meeting, including an April 1 deadline",
+      "detail": "Staff said three Chapter 9 changes are expected at the Board of Supervisors meeting on Wednesday, December 9, at 6 PM: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. No agenda or legal notice is posted yet. Until the Board votes, December 31 is still the deadline. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
+      "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
+      "new": true
+    },
+    {
+      "id": "county-ws-other-direction-2026-12-01",
+      "side": "County",
+      "date": "2026-12-01",
+      "title": "Members leaned toward protecting existing rentals if zoning changes later; campgrounds by special use permit",
+      "detail": "Members expressed an appetite to grandfather existing rentals, and homes already in the building permit process, if Chapter 17 is changed later; whether that would turn on a permit application or a permit issued was not fully settled. Campgrounds, hunting cabins and similar sites would be allowed by special use permit, and staff expects a zoning amendment so that a single campsite counts as a campground. A member asked staff for a written packet at the next meeting covering what was decided, what is on hold, the deadlines, and the changes compared with the 2025 ordinance. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
+      "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
+      "new": true
+    },
     {
       "id": "county-mpoa-letter-2026-11-24",
       "side": "County",
@@ -542,26 +585,6 @@
   ],
   "upcoming_meetings": [
     {
-      "id": "county-pc-2026-12-01",
-      "side": "County",
-      "date": "2026-12-01",
-      "time": "6:00 PM",
-      "title": "Planning Commission",
-      "detail": "6 PM, 20 East Gay Street, Harrisonburg, after the separate 3 to 5 PM joint work session on the rental zoning amendment. The agenda, posted November 25, has two rezonings (Bear Crossing Townhomes and Dynamo Transport) and no short-term rental item.",
-      "link": "https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12012026-988",
-      "new": false
-    },
-    {
-      "id": "county-ws-2026-12-01",
-      "side": "County",
-      "date": "2026-12-01",
-      "time": "3:00 PM",
-      "title": "Joint work session on the short-term rental zoning rules (Board of Supervisors and Planning Commission)",
-      "detail": "3 to 5 PM in the Community Development Community Room, entrance C, County Administration Center, 20 East Gay Street, Harrisonburg, before the Planning Commission's 6 PM meeting. The county's notice, reposted November 24, says the session is to discuss the short-term rental zoning ordinance amendment; the Board will give staff direction on the Chapter 17 zoning draft, including the recreational lodge rule. Staff are also expected to bring revised wording for the permit changes, including the proposed April 1 deadline. December 1 is not a permit deadline; the deadline is still December 31. As of the morning of December 1, no agenda, staff presentation, or draft text is posted.",
-      "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
-      "new": false
-    },
-    {
       "id": "assoc-catforce-2026-12-03",
       "side": "Association",
       "date": "2026-12-03",
@@ -595,7 +618,7 @@
       "date": "2026-12-09",
       "time": "3:00 PM",
       "title": "Board of Supervisors",
-      "detail": "On the county calendar: 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. As of the morning of December 1, no agenda or legal notice is posted. County staff have said proposed Chapter 9 permit changes are intended to be adopted at the Board's 6 PM session that evening. They include moving the permit deadline from December 31, 2026 to April 1, 2027, and letting the health department's approved septic capacity set occupancy for homes on septic. Until the Board votes, December 31 is the deadline.",
+      "detail": "The next key date. The County calendar shows the Board's day starting at 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. Staff said at the December 1 work session that three Chapter 9 permit changes are expected at the 6 PM session: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. As of the morning of December 2, no agenda or legal notice is posted. Until the Board votes, December 31 is the deadline.",
       "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
       "new": false
     },
@@ -642,7 +665,7 @@
       "side": "County",
       "date": "2026-12-31",
       "title": "Existing short-term rentals must apply for a county permit",
-      "detail": "Set by the ordinance adopted December 10, 2025. County staff have proposed moving it to April 1, 2027, and a Board vote could come on December 9. Until the Board votes, December 31 is the deadline. December 1 is not a permit deadline.",
+      "detail": "Set by the ordinance adopted December 10, 2025. Staff said on December 1 that moving it to April 1, 2027 is expected at the Board's December 9 meeting. Until the Board votes, December 31 is the deadline.",
       "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
       "new": false
     },
