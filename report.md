@@ -1,18 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Wednesday, December 2, 2026, 6:51 AM Eastern.
+Updated Thursday, December 3, 2026, 6:50 AM Eastern.
 
-**4 new since yesterday.**
+**Nothing new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-New:
-- Consider speaking during public comment at the December 9 Board meeting. Wednesday, December 9. https://www.rockinghamcountyva.gov/AgendaCenter
-- Board and Planning Commission put the rental zoning changes on hold. Tuesday, December 1. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
-- Three permit changes expected at the December 9 Board meeting, including an April 1 deadline. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter
-- Members leaned toward protecting existing rentals if zoning changes later; campgrounds by special use permit. Tuesday, December 1. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
-
-Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 7 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 6 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
 - Board of Supervisors strategic planning work session (no rental item). Thursday, December 3, 8:00 AM. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738
@@ -45,6 +39,7 @@ Main action: Tell the association what you think of Covenants 1 and 19. Covenant
 Next 14 days and open deadlines:
 - Rules Committee. Thursday, December 3. https://www.massanuttenvillage.com/community-happenings-calendar
 - Firewise meeting. Tuesday, December 8. https://www.massanuttenvillage.com/community-happenings-calendar
+- Covenant Amendment Task Force. Thursday, December 17. https://www.massanuttenvillage.com/community-happenings-calendar
 - Covenant feedback deadline: not announced.
 
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/association.html
