@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Thursday, December 3, 2026, 6:50 AM Eastern",
-  "updated_date": "2026-12-03",
+  "updated": "Friday, December 4, 2026, 6:50 AM Eastern",
+  "updated_date": "2026-12-04",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -35,7 +35,7 @@
         "link": "https://www.rockinghamcountyva.gov/172/Board-of-Supervisors",
         "link_label": "Board of Supervisors page",
         "due_label": "Write before",
-        "new": true
+        "new": false
       },
       "more_actions": [
         {
@@ -57,7 +57,7 @@
           "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
           "link_label": "County Agenda Center",
           "due_label": "Board meeting",
-          "new": true
+          "new": false
         },
         {
           "id": "call-county-permit-2026-12-31",
@@ -97,22 +97,12 @@
       ],
       "coming_up": [
         {
-          "id": "county-bos-strategic-2026-12-03",
-          "side": "County",
-          "date": "2026-12-03",
-          "time": "8:00 AM",
-          "title": "Board of Supervisors strategic planning work session (no rental item)",
-          "detail": "8 AM to 2 PM at Rockingham Park at the Crossroads. The County's public notice does not mention short-term rentals.",
-          "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738",
-          "new": false
-        },
-        {
           "id": "county-bos-2026-12-09",
           "side": "County",
           "date": "2026-12-09",
           "time": "3:00 PM",
           "title": "Board of Supervisors",
-          "detail": "The next key date. The County calendar shows the Board's day starting at 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. Staff said at the December 1 work session that three Chapter 9 permit changes are expected at the 6 PM session: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. As of the morning of December 3, no agenda or legal notice is posted, and staff's written summary of the December 1 session has not been posted yet. Until the Board votes, December 31 is the deadline.",
+          "detail": "The next key date. The County calendar shows the Board's day starting at 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. Staff said at the December 1 work session that three Chapter 9 permit changes are expected at the 6 PM session: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. As of early on December 4, no agenda or legal notice is posted, and staff's written summary of the December 1 session has not been posted yet. Board agendas usually post the Friday before the meeting. Until the Board votes, December 31 is the deadline.",
           "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
           "new": false
         },
@@ -134,7 +124,7 @@
           "title": "Board and Planning Commission put the rental zoning changes on hold",
           "detail": "At the December 1 joint work session, the Board of Supervisors and the Planning Commission gave staff direction to put the Chapter 17 short-term rental zoning changes on hold, including the recreational lodge rule and the special use permit line at 10 guests. Asked twice whether anyone wanted to proceed with Chapter 17, no member did. The direction is to let the Chapter 9 permit ordinance operate for about a year from the final permit deadline and gather data before revisiting zoning. The session ended well short of its scheduled two hours. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
           "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
-          "new": true
+          "new": false
         },
         {
           "id": "county-ch9-changes-dec9-2026-12-01",
@@ -143,7 +133,7 @@
           "title": "Three permit changes expected at the December 9 Board meeting, including an April 1 deadline",
           "detail": "Staff said three Chapter 9 changes are expected at the Board of Supervisors meeting on Wednesday, December 9, at 6 PM: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. No agenda or legal notice is posted yet. Until the Board votes, December 31 is still the deadline. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
           "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
-          "new": true
+          "new": false
         },
         {
           "id": "county-ws-other-direction-2026-12-01",
@@ -152,7 +142,7 @@
           "title": "Members leaned toward protecting existing rentals if zoning changes later; campgrounds by special use permit",
           "detail": "Members expressed an appetite to grandfather existing rentals, and homes already in the building permit process, if Chapter 17 is changed later; whether that would turn on a permit application or a permit issued was not fully settled. Campgrounds, hunting cabins and similar sites would be allowed by special use permit, and staff expects a zoning amendment so that a single campsite counts as a campground. A member asked staff for a written packet at the next meeting covering what was decided, what is on hold, the deadlines, and the changes compared with the 2025 ordinance. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
           "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
-          "new": true
+          "new": false
         },
         {
           "id": "county-mpoa-letter-2026-11-24",
@@ -260,15 +250,6 @@
           "detail": "The county's amended fiscal 2027 fee schedule, posted November 3, lists a $200 fee for a short-term rental permit application or renewal and a $250 fee to appeal a violation finding, a revocation, or a refused permit, both effective July 1, 2026.",
           "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23475",
           "new": false
-        },
-        {
-          "id": "county-joint-ws-notice-2026-11-02",
-          "side": "County",
-          "date": "2026-11-02",
-          "title": "Short-term rental work session set for November 12 at 11 AM",
-          "detail": "The county's public notice says the Board of Supervisors and the Planning Commission will meet jointly to discuss short-term rentals on Thursday, November 12 at 11 AM in the Community Development Meeting Room, Entrance C, Rockingham County Administration Center, 20 East Gay Street, Harrisonburg. No agenda or materials are posted yet.",
-          "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=736",
-          "new": false
         }
       ]
     },
@@ -300,15 +281,6 @@
       "more_actions": [],
       "coming_up": [
         {
-          "id": "assoc-catforce-2026-12-03",
-          "side": "Association",
-          "date": "2026-12-03",
-          "title": "Rules Committee",
-          "detail": "The calendar no longer lists the covenant task force for this date.",
-          "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
-          "new": false
-        },
-        {
           "id": "assoc-firewise-2026-12-08",
           "side": "Association",
           "date": "2026-12-08",
@@ -332,6 +304,15 @@
           "date": "2027-01-07",
           "title": "Rules Committee",
           "detail": "Time and place not listed.",
+          "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
+          "new": false
+        },
+        {
+          "id": "association-board-2027-01-16",
+          "side": "Association",
+          "date": "2027-01-16",
+          "title": "Association Board of Directors",
+          "detail": "Added from the public calendar.",
           "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
           "new": false
         }
@@ -360,7 +341,7 @@
       "link": "https://www.rockinghamcountyva.gov/172/Board-of-Supervisors",
       "link_label": "Board of Supervisors page",
       "due_label": "Write before",
-      "new": true
+      "new": false
     },
     {
       "id": "call-county-speak-2026-12-09",
@@ -381,7 +362,7 @@
       "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
       "link_label": "County Agenda Center",
       "due_label": "Board meeting",
-      "new": true
+      "new": false
     },
     {
       "id": "call-county-permit-2026-12-31",
@@ -446,7 +427,7 @@
       "title": "Board and Planning Commission put the rental zoning changes on hold",
       "detail": "At the December 1 joint work session, the Board of Supervisors and the Planning Commission gave staff direction to put the Chapter 17 short-term rental zoning changes on hold, including the recreational lodge rule and the special use permit line at 10 guests. Asked twice whether anyone wanted to proceed with Chapter 17, no member did. The direction is to let the Chapter 9 permit ordinance operate for about a year from the final permit deadline and gather data before revisiting zoning. The session ended well short of its scheduled two hours. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
       "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
-      "new": true
+      "new": false
     },
     {
       "id": "county-ch9-changes-dec9-2026-12-01",
@@ -455,7 +436,7 @@
       "title": "Three permit changes expected at the December 9 Board meeting, including an April 1 deadline",
       "detail": "Staff said three Chapter 9 changes are expected at the Board of Supervisors meeting on Wednesday, December 9, at 6 PM: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. No agenda or legal notice is posted yet. Until the Board votes, December 31 is still the deadline. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
       "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
-      "new": true
+      "new": false
     },
     {
       "id": "county-ws-other-direction-2026-12-01",
@@ -464,7 +445,7 @@
       "title": "Members leaned toward protecting existing rentals if zoning changes later; campgrounds by special use permit",
       "detail": "Members expressed an appetite to grandfather existing rentals, and homes already in the building permit process, if Chapter 17 is changed later; whether that would turn on a permit application or a permit issued was not fully settled. Campgrounds, hunting cabins and similar sites would be allowed by special use permit, and staff expects a zoning amendment so that a single campsite counts as a campground. A member asked staff for a written packet at the next meeting covering what was decided, what is on hold, the deadlines, and the changes compared with the 2025 ordinance. Source: Board of Supervisors and Planning Commission joint work session, December 1, 2026, held in public; official minutes not yet posted.",
       "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
-      "new": true
+      "new": false
     },
     {
       "id": "county-mpoa-letter-2026-11-24",
@@ -572,37 +553,9 @@
       "detail": "The county's amended fiscal 2027 fee schedule, posted November 3, lists a $200 fee for a short-term rental permit application or renewal and a $250 fee to appeal a violation finding, a revocation, or a refused permit, both effective July 1, 2026.",
       "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23475",
       "new": false
-    },
-    {
-      "id": "county-joint-ws-notice-2026-11-02",
-      "side": "County",
-      "date": "2026-11-02",
-      "title": "Short-term rental work session set for November 12 at 11 AM",
-      "detail": "The county's public notice says the Board of Supervisors and the Planning Commission will meet jointly to discuss short-term rentals on Thursday, November 12 at 11 AM in the Community Development Meeting Room, Entrance C, Rockingham County Administration Center, 20 East Gay Street, Harrisonburg. No agenda or materials are posted yet.",
-      "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=736",
-      "new": false
     }
   ],
   "upcoming_meetings": [
-    {
-      "id": "assoc-catforce-2026-12-03",
-      "side": "Association",
-      "date": "2026-12-03",
-      "title": "Rules Committee",
-      "detail": "The calendar no longer lists the covenant task force for this date.",
-      "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
-      "new": false
-    },
-    {
-      "id": "county-bos-strategic-2026-12-03",
-      "side": "County",
-      "date": "2026-12-03",
-      "time": "8:00 AM",
-      "title": "Board of Supervisors strategic planning work session (no rental item)",
-      "detail": "8 AM to 2 PM at Rockingham Park at the Crossroads. The County's public notice does not mention short-term rentals.",
-      "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=738",
-      "new": false
-    },
     {
       "id": "assoc-firewise-2026-12-08",
       "side": "Association",
@@ -618,7 +571,7 @@
       "date": "2026-12-09",
       "time": "3:00 PM",
       "title": "Board of Supervisors",
-      "detail": "The next key date. The County calendar shows the Board's day starting at 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. Staff said at the December 1 work session that three Chapter 9 permit changes are expected at the 6 PM session: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. As of the morning of December 3, no agenda or legal notice is posted, and staff's written summary of the December 1 session has not been posted yet. Until the Board votes, December 31 is the deadline.",
+      "detail": "The next key date. The County calendar shows the Board's day starting at 3 PM in the Board Conference Room, County Administration Center, 20 East Gay Street, Harrisonburg. Staff said at the December 1 work session that three Chapter 9 permit changes are expected at the 6 PM session: removing the setback requirement from the site layout, accepting septic systems approved by the Health Department, and moving the permit deadline from December 31, 2026 to April 1, 2027. As of early on December 4, no agenda or legal notice is posted, and staff's written summary of the December 1 session has not been posted yet. Board agendas usually post the Friday before the meeting. Until the Board votes, December 31 is the deadline.",
       "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
       "new": false
     },
