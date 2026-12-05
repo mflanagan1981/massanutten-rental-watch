@@ -1,20 +1,32 @@
 # Massanutten Rental Watch: daily report
 
-Updated Friday, December 4, 2026, 6:50 AM Eastern.
+Updated Saturday, December 5, 2026, 6:52 AM Eastern.
 
-**Nothing new since yesterday.**
+**5 new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 5 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+New:
+- December 9 agenda posted: public hearing at 6 PM on the three permit changes. Friday, December 4. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- County posted how to verify bedroom counts before a rental permit. Friday, December 4. https://www.rockinghamcountyva.gov/DocumentCenter/View/23546/Short-Term-Rental-Remodel-Process
+- 119 county rental permits approved, 35 under review, 80 awaiting review. Monday, November 30. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- Massanutten Water and Sewer Authority: annual review of rates. Wednesday, December 9, 2:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- Board of Supervisors. Wednesday, January 13, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter
+
+Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 4 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
-- Board of Supervisors. Wednesday, December 9, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter
+- Board of Supervisors. Wednesday, December 9, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- Board of Supervisors public hearing on the short-term rental permit changes (OA26-1929). Wednesday, December 9, 6:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- Massanutten Water and Sewer Authority: annual review of rates. Wednesday, December 9, 2:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
 
 Found in the last 30 days:
-- Board and Planning Commission put the rental zoning changes on hold. Tuesday, December 1. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
-- Three permit changes expected at the December 9 Board meeting, including an April 1 deadline. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter
-- Members leaned toward protecting existing rentals if zoning changes later; campgrounds by special use permit. Tuesday, December 1. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
+- December 9 agenda posted: public hearing at 6 PM on the three permit changes. Friday, December 4. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- County posted how to verify bedroom counts before a rental permit. Friday, December 4. https://www.rockinghamcountyva.gov/DocumentCenter/View/23546/Short-Term-Rental-Remodel-Process
+- 119 county rental permits approved, 35 under review, 80 awaiting review. Monday, November 30. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- Board and Planning Commission put the rental zoning changes on hold. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- Three permit changes go to a public hearing December 9, including an April 1 deadline. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+- Board supports protecting existing rentals if zoning changes later, tied to a building permit; campgrounds of one site. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
 - Property owners association wrote the Board and Planning Commission about the zoning draft. Tuesday, November 24.
 - Permit deadline is still December 31; staff propose April 1, with a possible Board vote December 9. Wednesday, November 25. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
 - County reposted the December 1 notice: the session is on the rental zoning amendment. Tuesday, November 24. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
