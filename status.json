@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Saturday, December 5, 2026, 6:52 AM Eastern",
-  "updated_date": "2026-12-05",
+  "updated": "Sunday, December 6, 2026, 6:50 AM Eastern",
+  "updated_date": "2026-12-06",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -113,7 +113,7 @@
           "date": "2026-12-09",
           "time": "6:00 PM",
           "title": "Board of Supervisors public hearing on the short-term rental permit changes (OA26-1929)",
-          "detail": "Item 11c on the posted agenda, in the 6 PM public hearings session at the County Administration Center, 20 East Gay Street, Harrisonburg, after two rezonings and three special use permits. The amendment to Chapter 9, section 9-4 would move the application deadline from December 31, 2026 to April 1, 2027; let septic homes have the maximum overnight occupancy \"as otherwise approved by the Virginia Department of Health\"; and remove setbacks from the site layout requirement. Two guests per bedroom plus four on public sewer is unchanged. As a public hearing, the public can speak. Until the Board votes, December 31 is still the deadline.",
+          "detail": "Item 11c on the posted agenda, in the 6 PM public hearings session at the County Administration Center, 20 East Gay Street, Harrisonburg, after two rezonings and three special use permits. The amendment to Chapter 9, section 9-4 would move the application deadline from December 31, 2026 to April 1, 2027; let septic homes have the maximum overnight occupancy \"as otherwise approved by the Virginia Department of Health\"; and remove setbacks from the site layout requirement. Two guests per bedroom plus four on public sewer is unchanged. As a public hearing, the public can speak. Until the Board votes, December 31 is still the deadline. As of December 6 the agenda packet has not been revised, and no separate legal notice is posted on the County website.",
           "link": "https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989",
           "new": false
         },
@@ -288,15 +288,6 @@
           "title": "84 county rental permits approved, 21 in review",
           "detail": "As of November 5, the county had approved 84 short-term rental permits and had 21 more in review, according to the work session packet. Applications opened in June 2026.",
           "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
-          "new": false
-        },
-        {
-          "id": "county-str-fees-2026-11-03",
-          "side": "County",
-          "date": "2026-11-03",
-          "title": "County fee schedule: $200 rental permit, $250 to appeal",
-          "detail": "The county's amended fiscal 2027 fee schedule, posted November 3, lists a $200 fee for a short-term rental permit application or renewal and a $250 fee to appeal a violation finding, a revocation, or a refused permit, both effective July 1, 2026.",
-          "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23475",
           "new": false
         }
       ]
@@ -620,15 +611,6 @@
       "detail": "As of November 5, the county had approved 84 short-term rental permits and had 21 more in review, according to the work session packet. Applications opened in June 2026.",
       "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
       "new": false
-    },
-    {
-      "id": "county-str-fees-2026-11-03",
-      "side": "County",
-      "date": "2026-11-03",
-      "title": "County fee schedule: $200 rental permit, $250 to appeal",
-      "detail": "The county's amended fiscal 2027 fee schedule, posted November 3, lists a $200 fee for a short-term rental permit application or renewal and a $250 fee to appeal a violation finding, a revocation, or a refused permit, both effective July 1, 2026.",
-      "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23475",
-      "new": false
     }
   ],
   "upcoming_meetings": [
@@ -657,7 +639,7 @@
       "date": "2026-12-09",
       "time": "6:00 PM",
       "title": "Board of Supervisors public hearing on the short-term rental permit changes (OA26-1929)",
-      "detail": "Item 11c on the posted agenda, in the 6 PM public hearings session at the County Administration Center, 20 East Gay Street, Harrisonburg, after two rezonings and three special use permits. The amendment to Chapter 9, section 9-4 would move the application deadline from December 31, 2026 to April 1, 2027; let septic homes have the maximum overnight occupancy \"as otherwise approved by the Virginia Department of Health\"; and remove setbacks from the site layout requirement. Two guests per bedroom plus four on public sewer is unchanged. As a public hearing, the public can speak. Until the Board votes, December 31 is still the deadline.",
+      "detail": "Item 11c on the posted agenda, in the 6 PM public hearings session at the County Administration Center, 20 East Gay Street, Harrisonburg, after two rezonings and three special use permits. The amendment to Chapter 9, section 9-4 would move the application deadline from December 31, 2026 to April 1, 2027; let septic homes have the maximum overnight occupancy \"as otherwise approved by the Virginia Department of Health\"; and remove setbacks from the site layout requirement. Two guests per bedroom plus four on public sewer is unchanged. As a public hearing, the public can speak. Until the Board votes, December 31 is still the deadline. As of December 6 the agenda packet has not been revised, and no separate legal notice is posted on the County website.",
       "link": "https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989",
       "new": false
     },

@@ -1,19 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Saturday, December 5, 2026, 6:52 AM Eastern.
+Updated Sunday, December 6, 2026, 6:50 AM Eastern.
 
-**5 new since yesterday.**
+**Nothing new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-New:
-- December 9 agenda posted: public hearing at 6 PM on the three permit changes. Friday, December 4. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
-- County posted how to verify bedroom counts before a rental permit. Friday, December 4. https://www.rockinghamcountyva.gov/DocumentCenter/View/23546/Short-Term-Rental-Remodel-Process
-- 119 county rental permits approved, 35 under review, 80 awaiting review. Monday, November 30. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
-- Massanutten Water and Sewer Authority: annual review of rates. Wednesday, December 9, 2:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
-- Board of Supervisors. Wednesday, January 13, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter
-
-Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 4 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 3 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
 - Board of Supervisors. Wednesday, December 9, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
@@ -38,7 +31,6 @@ Found in the last 30 days:
 - Draft county zoning rules: over 10 guests would need a special permit and commercial construction. Friday, November 6. https://www.rockinghamcountyva.gov/DocumentCenter/View/23485
 - Draft came from a Land Use Committee that met in June and September. Friday, November 6. https://www.rockinghamcountyva.gov/DocumentCenter/View/23485
 - 84 county rental permits approved, 21 in review. Thursday, November 5. https://www.rockinghamcountyva.gov/DocumentCenter/View/23485
-- County fee schedule: $200 rental permit, $250 to appeal. Tuesday, November 3. https://www.rockinghamcountyva.gov/DocumentCenter/View/23475
 
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 
