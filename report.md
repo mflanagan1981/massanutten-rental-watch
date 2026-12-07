@@ -1,12 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Sunday, December 6, 2026, 6:50 AM Eastern.
+Updated Monday, December 7, 2026, 6:51 AM Eastern.
 
 **Nothing new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 3 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, in 2 days. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
 - Board of Supervisors. Wednesday, December 9, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
