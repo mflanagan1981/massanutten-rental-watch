@@ -1,12 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Tuesday, December 8, 2026, 6:52 AM Eastern.
+Updated Wednesday, December 9, 2026, 6:51 AM Eastern.
 
 **Nothing new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, tomorrow. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, today. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
 - Board of Supervisors. Wednesday, December 9, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
@@ -36,7 +36,6 @@ Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 Main action: Tell the association what you think of Covenants 1 and 19. Covenant 1 would ban outdoor fires without written approval. Covenant 19 adds new limits on activities, lighting, and quiet hours. Seven more sections were posted October 31, including Covenant 25 on assessments. No deadline is posted, so comments are still open. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 
 Next 14 days and open deadlines:
-- Firewise meeting. Tuesday, December 8. https://www.massanuttenvillage.com/community-happenings-calendar
 - Covenant Amendment Task Force. Thursday, December 17. https://www.massanuttenvillage.com/community-happenings-calendar
 - Covenant feedback deadline: not announced.
 
