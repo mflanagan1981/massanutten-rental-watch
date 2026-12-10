@@ -1,19 +1,18 @@
 # Massanutten Rental Watch: daily report
 
-Updated Wednesday, December 9, 2026, 6:51 AM Eastern.
+Updated Thursday, December 10, 2026, 6:53 AM Eastern.
 
-**Nothing new since yesterday.**
+**1 new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Thank the supervisors for letting the permit ordinance work first. Write before Wed Dec 9, today. On December 1 the County put the rental zoning changes on hold to let the permit ordinance work first. A short thank-you before the December 9 Board meeting shows owners want to make it work. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+New:
+- December 9 vote on the permit changes: result not posted yet. Thursday, December 10. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
 
-Next 14 days and open deadlines:
-- Board of Supervisors. Wednesday, December 9, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
-- Board of Supervisors public hearing on the short-term rental permit changes (OA26-1929). Wednesday, December 9, 6:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
-- Massanutten Water and Sewer Authority: annual review of rates. Wednesday, December 9, 2:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
+Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 34 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Found in the last 30 days:
+- December 9 vote on the permit changes: result not posted yet. Thursday, December 10. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
 - December 9 agenda posted: public hearing at 6 PM on the three permit changes. Friday, December 4. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
 - County posted how to verify bedroom counts before a rental permit. Friday, December 4. https://www.rockinghamcountyva.gov/DocumentCenter/View/23546/Short-Term-Rental-Remodel-Process
 - 119 county rental permits approved, 35 under review, 80 awaiting review. Monday, November 30. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
