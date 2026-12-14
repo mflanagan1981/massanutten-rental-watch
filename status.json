@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Sunday, December 13, 2026, 6:51 AM Eastern",
-  "updated_date": "2026-12-13",
+  "updated": "Monday, December 14, 2026, 6:51 AM Eastern",
+  "updated_date": "2026-12-14",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -44,7 +44,7 @@
           "date": "2026-12-31",
           "title": "Get your county rental permit application in now: do not wait for the deadline change",
           "short": "The Board was to vote December 9 on moving the deadline to April 1, 2027. The result is not posted yet, and the County's page still says December 31, 2026, so apply now.",
-          "detail": "The County permit deadline is December 31, 2026. The Board was to consider moving it to April 1, 2027 at its December 9 meeting. As of the morning of December 13 the outcome is not posted on the County website, and the County's short-term rental page still says permits are required by December 31, 2026. Until the County confirms a change, treat December 31 as the deadline. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board put the zoning changes on hold until one year after the permit deadline, so the permit is now the County's main tool. The Board also said it would support protecting existing rentals if zoning changes later. If your property's assessment record shows fewer bedrooms than your home has, the County now asks for a bedroom verification building permit first.",
+          "detail": "The County permit deadline is December 31, 2026. The Board was to consider moving it to April 1, 2027 at its December 9 meeting. As of the morning of December 14 the outcome is not posted on the County website, and the County's short-term rental page still says permits are required by December 31, 2026. Until the County confirms a change, treat December 31 as the deadline. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board put the zoning changes on hold until one year after the permit deadline, so the permit is now the County's main tool. The Board also said it would support protecting existing rentals if zoning changes later. If your property's assessment record shows fewer bedrooms than your home has, the County now asks for a bedroom verification building permit first.",
           "steps_label": "What you need",
           "steps": [
             "Download the application from the county's Short-Term Rentals page.",
@@ -102,7 +102,7 @@
           "side": "County",
           "date": "2026-12-10",
           "title": "December 9 vote on the permit changes: result not posted yet",
-          "detail": "As of the morning of December 13, the County has not posted the result of the Board's December 9 action on OA26-1929, the Chapter 9 permit changes (April 1, 2027 deadline, septic occupancy as approved by the Virginia Department of Health, setbacks off the site layout). Checked: the County news feed, the Agenda Center (no December 9 minutes or action summary), the short-term rental pages, the County's video channel, and the posted ordinance and application, which are unchanged. The short-term rental page still says permits are required by December 31, 2026, so treat that as the deadline until the County confirms a change. The agenda was re-posted once more on the morning of December 9, dropping an afternoon item; the permit changes became item 8c, with the ordinance text unchanged.",
+          "detail": "As of the morning of December 14, the County has not posted the result of the Board's December 9 action on OA26-1929, the Chapter 9 permit changes (April 1, 2027 deadline, septic occupancy as approved by the Virginia Department of Health, setbacks off the site layout). Checked: the County news feed, the Agenda Center (no December 9 minutes or action summary), the short-term rental pages, the County's video channel, and the posted ordinance and application, which are unchanged. The short-term rental page still says permits are required by December 31, 2026, so treat that as the deadline until the County confirms a change. The agenda was re-posted once more on the morning of December 9, dropping an afternoon item; the permit changes became item 8c, with the ordinance text unchanged.",
           "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
           "new": false
         },
@@ -193,42 +193,6 @@
           "title": "County notice: the December 1 rental session is a joint Board and Planning Commission work session",
           "detail": "The county's notice says the Board of Supervisors and the Planning Commission will meet jointly to discuss short-term rentals on Tuesday, December 1 from 3 to 5 PM in the Community Development Community Room, entrance C, Rockingham County Administration Center, 20 East Gay Street, Harrisonburg. The county reposted the notice on November 24. No agenda or materials are posted yet. Work sessions usually take no public comment, so writing beforehand is the way to be heard.",
           "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
-          "new": false
-        },
-        {
-          "id": "county-ws-result-2026-11-12",
-          "side": "County",
-          "date": "2026-11-12",
-          "title": "Work session: no decisions; the Board returns to the zoning draft December 1",
-          "detail": "Staff presented the draft zoning, campground and permit changes as a starting point. Supervisors said they want time to think and will give staff direction at a work session on December 1, and staff said the draft will not change before then. The Board directed staff to bring the septic occupancy change to its December 9 meeting.",
-          "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
-          "new": false
-        },
-        {
-          "id": "county-grandfather-2026-11-12",
-          "side": "County",
-          "date": "2026-11-12",
-          "title": "Staff: rentals permitted by the deadline would keep operating under the new zoning",
-          "detail": "Staff said rentals that obtain the county permit by the deadline would continue, whatever the new zoning says for their district. The recreational lodge rule (special use permit and commercial building standards above 10 guests) would apply to new rentals, new construction and homes converting to rental. Grandfathered homes still must meet septic, building, fire and parking requirements. Whether that status passes to a buyer was not answered. Staff also said the Virginia building code itself does not set the 10-guest line. The permit deadline is December 31, 2026, unless the Board votes to move it.",
-          "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
-          "new": false
-        },
-        {
-          "id": "county-zoning-districts-2026-11-12",
-          "side": "County",
-          "date": "2026-11-12",
-          "title": "Draft zoning: new rentals by right only in A-1, A-2, RV and R-4; Massanutten stays by right",
-          "detail": "Under the draft, new short-term rentals in single-family homes would be allowed by right only in the A-1, A-2, RV and R-4 (Massanutten) districts, need a special use permit in RR-1, and be prohibited in R-1, R-2, R-3 and the planned residential districts. Duplexes and rowhouses would be allowed only in R-4, at two guests per bedroom. Owner-occupied rentals would be allowed everywhere, with a 90-day yearly limit when the owner is away.",
-          "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
-          "new": false
-        },
-        {
-          "id": "county-deadline-2026-11-12",
-          "side": "County",
-          "date": "2026-11-12",
-          "title": "Permit deadline stays December 31 for now; April 1 extension to be considered December 9",
-          "detail": "Supervisors split on extending the deadline. As discussion ended, an extension to April 1, 2027 appeared to have enough support to come back for consideration at the December 9 meeting, but no vote was taken. Staff said about 84 permits were approved and 21 were in review as of November 5, out of an estimated 700 or more rentals. A complete application by the deadline is what counts.",
-          "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
           "new": false
         }
       ]
@@ -329,7 +293,7 @@
       "date": "2026-12-31",
       "title": "Get your county rental permit application in now: do not wait for the deadline change",
       "short": "The Board was to vote December 9 on moving the deadline to April 1, 2027. The result is not posted yet, and the County's page still says December 31, 2026, so apply now.",
-      "detail": "The County permit deadline is December 31, 2026. The Board was to consider moving it to April 1, 2027 at its December 9 meeting. As of the morning of December 13 the outcome is not posted on the County website, and the County's short-term rental page still says permits are required by December 31, 2026. Until the County confirms a change, treat December 31 as the deadline. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board put the zoning changes on hold until one year after the permit deadline, so the permit is now the County's main tool. The Board also said it would support protecting existing rentals if zoning changes later. If your property's assessment record shows fewer bedrooms than your home has, the County now asks for a bedroom verification building permit first.",
+      "detail": "The County permit deadline is December 31, 2026. The Board was to consider moving it to April 1, 2027 at its December 9 meeting. As of the morning of December 14 the outcome is not posted on the County website, and the County's short-term rental page still says permits are required by December 31, 2026. Until the County confirms a change, treat December 31 as the deadline. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board put the zoning changes on hold until one year after the permit deadline, so the permit is now the County's main tool. The Board also said it would support protecting existing rentals if zoning changes later. If your property's assessment record shows fewer bedrooms than your home has, the County now asks for a bedroom verification building permit first.",
       "steps_label": "What you need",
       "steps": [
         "Download the application from the county's Short-Term Rentals page.",
@@ -385,7 +349,7 @@
       "side": "County",
       "date": "2026-12-10",
       "title": "December 9 vote on the permit changes: result not posted yet",
-      "detail": "As of the morning of December 13, the County has not posted the result of the Board's December 9 action on OA26-1929, the Chapter 9 permit changes (April 1, 2027 deadline, septic occupancy as approved by the Virginia Department of Health, setbacks off the site layout). Checked: the County news feed, the Agenda Center (no December 9 minutes or action summary), the short-term rental pages, the County's video channel, and the posted ordinance and application, which are unchanged. The short-term rental page still says permits are required by December 31, 2026, so treat that as the deadline until the County confirms a change. The agenda was re-posted once more on the morning of December 9, dropping an afternoon item; the permit changes became item 8c, with the ordinance text unchanged.",
+      "detail": "As of the morning of December 14, the County has not posted the result of the Board's December 9 action on OA26-1929, the Chapter 9 permit changes (April 1, 2027 deadline, septic occupancy as approved by the Virginia Department of Health, setbacks off the site layout). Checked: the County news feed, the Agenda Center (no December 9 minutes or action summary), the short-term rental pages, the County's video channel, and the posted ordinance and application, which are unchanged. The short-term rental page still says permits are required by December 31, 2026, so treat that as the deadline until the County confirms a change. The agenda was re-posted once more on the morning of December 9, dropping an afternoon item; the permit changes became item 8c, with the ordinance text unchanged.",
       "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
       "new": false
     },
@@ -476,42 +440,6 @@
       "title": "County notice: the December 1 rental session is a joint Board and Planning Commission work session",
       "detail": "The county's notice says the Board of Supervisors and the Planning Commission will meet jointly to discuss short-term rentals on Tuesday, December 1 from 3 to 5 PM in the Community Development Community Room, entrance C, Rockingham County Administration Center, 20 East Gay Street, Harrisonburg. The county reposted the notice on November 24. No agenda or materials are posted yet. Work sessions usually take no public comment, so writing beforehand is the way to be heard.",
       "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
-      "new": false
-    },
-    {
-      "id": "county-ws-result-2026-11-12",
-      "side": "County",
-      "date": "2026-11-12",
-      "title": "Work session: no decisions; the Board returns to the zoning draft December 1",
-      "detail": "Staff presented the draft zoning, campground and permit changes as a starting point. Supervisors said they want time to think and will give staff direction at a work session on December 1, and staff said the draft will not change before then. The Board directed staff to bring the septic occupancy change to its December 9 meeting.",
-      "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
-      "new": false
-    },
-    {
-      "id": "county-grandfather-2026-11-12",
-      "side": "County",
-      "date": "2026-11-12",
-      "title": "Staff: rentals permitted by the deadline would keep operating under the new zoning",
-      "detail": "Staff said rentals that obtain the county permit by the deadline would continue, whatever the new zoning says for their district. The recreational lodge rule (special use permit and commercial building standards above 10 guests) would apply to new rentals, new construction and homes converting to rental. Grandfathered homes still must meet septic, building, fire and parking requirements. Whether that status passes to a buyer was not answered. Staff also said the Virginia building code itself does not set the 10-guest line. The permit deadline is December 31, 2026, unless the Board votes to move it.",
-      "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
-      "new": false
-    },
-    {
-      "id": "county-zoning-districts-2026-11-12",
-      "side": "County",
-      "date": "2026-11-12",
-      "title": "Draft zoning: new rentals by right only in A-1, A-2, RV and R-4; Massanutten stays by right",
-      "detail": "Under the draft, new short-term rentals in single-family homes would be allowed by right only in the A-1, A-2, RV and R-4 (Massanutten) districts, need a special use permit in RR-1, and be prohibited in R-1, R-2, R-3 and the planned residential districts. Duplexes and rowhouses would be allowed only in R-4, at two guests per bedroom. Owner-occupied rentals would be allowed everywhere, with a 90-day yearly limit when the owner is away.",
-      "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
-      "new": false
-    },
-    {
-      "id": "county-deadline-2026-11-12",
-      "side": "County",
-      "date": "2026-11-12",
-      "title": "Permit deadline stays December 31 for now; April 1 extension to be considered December 9",
-      "detail": "Supervisors split on extending the deadline. As discussion ended, an extension to April 1, 2027 appeared to have enough support to come back for consideration at the December 9 meeting, but no vote was taken. Staff said about 84 permits were approved and 21 were in review as of November 5, out of an estimated 700 or more rentals. A complete application by the deadline is what counts.",
-      "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23485",
       "new": false
     }
   ],

@@ -1,12 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Sunday, December 13, 2026, 6:51 AM Eastern.
+Updated Monday, December 14, 2026, 6:51 AM Eastern.
 
 **Nothing new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 31 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 30 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Found in the last 30 days:
 - December 9 vote on the permit changes: result not posted yet. Thursday, December 10. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
@@ -20,10 +20,6 @@ Found in the last 30 days:
 - Permit deadline is still December 31; staff propose April 1, with a possible Board vote December 9. Wednesday, November 25. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
 - County reposted the December 1 notice: the session is on the rental zoning amendment. Tuesday, November 24. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
 - County notice: the December 1 rental session is a joint Board and Planning Commission work session. Wednesday, November 18. https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739
-- Work session: no decisions; the Board returns to the zoning draft December 1. Thursday, November 12. https://www.rockinghamcountyva.gov/DocumentCenter/View/23485
-- Staff: rentals permitted by the deadline would keep operating under the new zoning. Thursday, November 12. https://www.rockinghamcountyva.gov/DocumentCenter/View/23485
-- Draft zoning: new rentals by right only in A-1, A-2, RV and R-4; Massanutten stays by right. Thursday, November 12. https://www.rockinghamcountyva.gov/DocumentCenter/View/23485
-- Permit deadline stays December 31 for now; April 1 extension to be considered December 9. Thursday, November 12. https://www.rockinghamcountyva.gov/DocumentCenter/View/23485
 
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 
