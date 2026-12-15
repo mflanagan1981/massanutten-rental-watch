@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Monday, December 14, 2026, 6:51 AM Eastern",
-  "updated_date": "2026-12-14",
+  "updated": "Tuesday, December 15, 2026, 6:55 AM Eastern",
+  "updated_date": "2026-12-15",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -12,7 +12,7 @@
     "county": {
       "name": "Rockingham County",
       "headline": "Work with rental owners, in public",
-      "lede": "On December 1 the Board of Supervisors and the Planning Commission put the rental zoning changes on hold, to let the permit ordinance work for about a year first. The Board was to vote December 9 on moving the permit deadline to April 1, 2027; the result is not posted yet. Owners are asking the County to keep working with rental owners, in public, as it gathers data.",
+      "lede": "On December 1 the Board of Supervisors and the Planning Commission put the rental zoning changes on hold, to let the permit ordinance work for about a year first. The County's pages now give April 1, 2027 as the permit deadline. Owners are asking the County to keep working with rental owners, in public, as it gathers data.",
       "page": "https://mflanagan1981.github.io/massanutten-rental-watch/county.html",
       "embed": "https://mflanagan1981.github.io/massanutten-rental-watch/embed-county.html",
       "main_action": {
@@ -41,10 +41,10 @@
         {
           "id": "call-county-permit-2026-12-31",
           "side": "County",
-          "date": "2026-12-31",
-          "title": "Get your county rental permit application in now: do not wait for the deadline change",
-          "short": "The Board was to vote December 9 on moving the deadline to April 1, 2027. The result is not posted yet, and the County's page still says December 31, 2026, so apply now.",
-          "detail": "The County permit deadline is December 31, 2026. The Board was to consider moving it to April 1, 2027 at its December 9 meeting. As of the morning of December 14 the outcome is not posted on the County website, and the County's short-term rental page still says permits are required by December 31, 2026. Until the County confirms a change, treat December 31 as the deadline. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board put the zoning changes on hold until one year after the permit deadline, so the permit is now the County's main tool. The Board also said it would support protecting existing rentals if zoning changes later. If your property's assessment record shows fewer bedrooms than your home has, the County now asks for a bedroom verification building permit first.",
+          "date": "2027-04-01",
+          "title": "Get your county rental permit application in",
+          "short": "The County now gives April 1, 2027 as the deadline for a complete application. Applying early leaves time to fix anything the County asks for.",
+          "detail": "The County's Short Term Rentals page, updated December 14, 2026, now says permits are required by April 1, 2027, and its Frequently Asked Questions say a complete application must be submitted by April 1, 2027. The Board acted on the change on December 9; the minutes are not posted yet. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board put the zoning changes on hold until one year after the permit deadline, so the permit is now the County's main tool. The Board also said it would support protecting existing rentals if zoning changes later. If your property's assessment record shows fewer bedrooms than your home has, the County now asks for a bedroom verification building permit first.",
           "steps_label": "What you need",
           "steps": [
             "Download the application from the county's Short-Term Rentals page.",
@@ -52,7 +52,7 @@
             "The form allows up to two guests per bedroom, plus four on public sewer. The Board said it would support protecting existing rentals if zoning changes later, so enter the occupancy you actually need, up to that limit.",
             "Attach a site layout, a fire safety and evacuation plan with a diagram for each bedroom, proof of short-term rental liability insurance, and the $200 application fee.",
             "The affidavit of compliance on that page is for renewing next year, not for this application.",
-            "Apply now rather than waiting for a deadline change. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
+            "Apply early rather than waiting for April. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
           ],
           "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
           "link_label": "County short-term rental page",
@@ -77,15 +77,6 @@
       ],
       "coming_up": [
         {
-          "id": "county-permit-deadline",
-          "side": "County",
-          "date": "2026-12-31",
-          "title": "Existing short-term rentals must apply for a county permit",
-          "detail": "Set by the ordinance adopted December 10, 2025. The Board holds a public hearing on December 9 (OA26-1929) on moving it to April 1, 2027. Until the Board votes, December 31 is the deadline.",
-          "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
-          "new": false
-        },
-        {
           "id": "county-bos-2027-01-13",
           "side": "County",
           "date": "2027-01-13",
@@ -94,15 +85,33 @@
           "detail": "The next Board meeting after December 9, per the December 9 agenda.",
           "link": "https://www.rockinghamcountyva.gov/AgendaCenter",
           "new": false
+        },
+        {
+          "id": "county-permit-deadline",
+          "side": "County",
+          "date": "2027-04-01",
+          "title": "Existing short-term rentals must apply for a county permit",
+          "detail": "Moved from December 31, 2026 to April 1, 2027. The County's Short Term Rentals page, updated December 14, 2026, says every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions say a complete application must be submitted by April 1, 2027. The Board acted on the change (OA26-1929) on December 9; the meeting minutes are not posted yet.",
+          "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
+          "new": false
         }
       ],
       "findings": [
         {
+          "id": "county-deadline-april-2027-2026-12-14",
+          "side": "County",
+          "date": "2026-12-14",
+          "title": "County pages now say the permit deadline is April 1, 2027",
+          "detail": "On December 14 the County updated its Short Term Rentals page to say every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions to say operators \"must submit a complete application by April 1, 2027.\" This reflects the Board's December 9 action on OA26-1929. The other two changes in that amendment are not yet shown on the County's pages: the Frequently Asked Questions still give septic homes two guests per bedroom, without the wording on occupancy approved by the Virginia Department of Health, and the Property Management Plan Checklist still lists setback distances on the site layout. The meeting minutes and the updated ordinance text are not posted yet.",
+          "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
+          "new": true
+        },
+        {
           "id": "county-dec9-outcome-pending-2026-12-10",
           "side": "County",
           "date": "2026-12-10",
-          "title": "December 9 vote on the permit changes: result not posted yet",
-          "detail": "As of the morning of December 14, the County has not posted the result of the Board's December 9 action on OA26-1929, the Chapter 9 permit changes (April 1, 2027 deadline, septic occupancy as approved by the Virginia Department of Health, setbacks off the site layout). Checked: the County news feed, the Agenda Center (no December 9 minutes or action summary), the short-term rental pages, the County's video channel, and the posted ordinance and application, which are unchanged. The short-term rental page still says permits are required by December 31, 2026, so treat that as the deadline until the County confirms a change. The agenda was re-posted once more on the morning of December 9, dropping an afternoon item; the permit changes became item 8c, with the ordinance text unchanged.",
+          "title": "December 9 vote on the permit changes: the County posted no result for five days",
+          "detail": "After the Board's December 9 meeting, no County source showed the result on OA26-1929 until December 14, when the County's rental pages changed the deadline to April 1, 2027. The meeting minutes are still not posted.",
           "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
           "new": false
         },
@@ -290,10 +299,10 @@
     {
       "id": "call-county-permit-2026-12-31",
       "side": "County",
-      "date": "2026-12-31",
-      "title": "Get your county rental permit application in now: do not wait for the deadline change",
-      "short": "The Board was to vote December 9 on moving the deadline to April 1, 2027. The result is not posted yet, and the County's page still says December 31, 2026, so apply now.",
-      "detail": "The County permit deadline is December 31, 2026. The Board was to consider moving it to April 1, 2027 at its December 9 meeting. As of the morning of December 14 the outcome is not posted on the County website, and the County's short-term rental page still says permits are required by December 31, 2026. Until the County confirms a change, treat December 31 as the deadline. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board put the zoning changes on hold until one year after the permit deadline, so the permit is now the County's main tool. The Board also said it would support protecting existing rentals if zoning changes later. If your property's assessment record shows fewer bedrooms than your home has, the County now asks for a bedroom verification building permit first.",
+      "date": "2027-04-01",
+      "title": "Get your county rental permit application in",
+      "short": "The County now gives April 1, 2027 as the deadline for a complete application. Applying early leaves time to fix anything the County asks for.",
+      "detail": "The County's Short Term Rentals page, updated December 14, 2026, now says permits are required by April 1, 2027, and its Frequently Asked Questions say a complete application must be submitted by April 1, 2027. The Board acted on the change on December 9; the minutes are not posted yet. Every short-term rental already operating must apply, and a complete application, including the fee, is what must be in by the deadline, not an approved permit. On December 1 the Board put the zoning changes on hold until one year after the permit deadline, so the permit is now the County's main tool. The Board also said it would support protecting existing rentals if zoning changes later. If your property's assessment record shows fewer bedrooms than your home has, the County now asks for a bedroom verification building permit first.",
       "steps_label": "What you need",
       "steps": [
         "Download the application from the county's Short-Term Rentals page.",
@@ -301,7 +310,7 @@
         "The form allows up to two guests per bedroom, plus four on public sewer. The Board said it would support protecting existing rentals if zoning changes later, so enter the occupancy you actually need, up to that limit.",
         "Attach a site layout, a fire safety and evacuation plan with a diagram for each bedroom, proof of short-term rental liability insurance, and the $200 application fee.",
         "The affidavit of compliance on that page is for renewing next year, not for this application.",
-        "Apply now rather than waiting for a deadline change. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
+        "Apply early rather than waiting for April. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
       ],
       "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
       "link_label": "County short-term rental page",
@@ -345,11 +354,20 @@
   ],
   "key_findings_last_30_days": [
     {
+      "id": "county-deadline-april-2027-2026-12-14",
+      "side": "County",
+      "date": "2026-12-14",
+      "title": "County pages now say the permit deadline is April 1, 2027",
+      "detail": "On December 14 the County updated its Short Term Rentals page to say every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions to say operators \"must submit a complete application by April 1, 2027.\" This reflects the Board's December 9 action on OA26-1929. The other two changes in that amendment are not yet shown on the County's pages: the Frequently Asked Questions still give septic homes two guests per bedroom, without the wording on occupancy approved by the Virginia Department of Health, and the Property Management Plan Checklist still lists setback distances on the site layout. The meeting minutes and the updated ordinance text are not posted yet.",
+      "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
+      "new": true
+    },
+    {
       "id": "county-dec9-outcome-pending-2026-12-10",
       "side": "County",
       "date": "2026-12-10",
-      "title": "December 9 vote on the permit changes: result not posted yet",
-      "detail": "As of the morning of December 14, the County has not posted the result of the Board's December 9 action on OA26-1929, the Chapter 9 permit changes (April 1, 2027 deadline, septic occupancy as approved by the Virginia Department of Health, setbacks off the site layout). Checked: the County news feed, the Agenda Center (no December 9 minutes or action summary), the short-term rental pages, the County's video channel, and the posted ordinance and application, which are unchanged. The short-term rental page still says permits are required by December 31, 2026, so treat that as the deadline until the County confirms a change. The agenda was re-posted once more on the morning of December 9, dropping an afternoon item; the permit changes became item 8c, with the ordinance text unchanged.",
+      "title": "December 9 vote on the permit changes: the County posted no result for five days",
+      "detail": "After the Board's December 9 meeting, no County source showed the result on OA26-1929 until December 14, when the County's rental pages changed the deadline to April 1, 2027. The meeting minutes are still not posted.",
       "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
       "new": false
     },
@@ -495,9 +513,9 @@
     {
       "id": "county-permit-deadline",
       "side": "County",
-      "date": "2026-12-31",
+      "date": "2027-04-01",
       "title": "Existing short-term rentals must apply for a county permit",
-      "detail": "Set by the ordinance adopted December 10, 2025. The Board holds a public hearing on December 9 (OA26-1929) on moving it to April 1, 2027. Until the Board votes, December 31 is the deadline.",
+      "detail": "Moved from December 31, 2026 to April 1, 2027. The County's Short Term Rentals page, updated December 14, 2026, says every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions say a complete application must be submitted by April 1, 2027. The Board acted on the change (OA26-1929) on December 9; the meeting minutes are not posted yet.",
       "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
       "new": false
     },
