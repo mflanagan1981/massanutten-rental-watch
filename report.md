@@ -1,17 +1,18 @@
 # Massanutten Rental Watch: daily report
 
-Updated Tuesday, December 15, 2026, 6:55 AM Eastern.
+Updated Wednesday, December 16, 2026, 6:53 AM Eastern.
 
 **1 new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
 New:
-- County pages now say the permit deadline is April 1, 2027. Monday, December 14. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
+- County's posted ordinance now includes all three permit changes. Monday, December 14. https://www.rockinghamcountyva.gov/DocumentCenter/View/23172
 
-Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 29 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 28 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Found in the last 30 days:
+- County's posted ordinance now includes all three permit changes. Monday, December 14. https://www.rockinghamcountyva.gov/DocumentCenter/View/23172
 - County pages now say the permit deadline is April 1, 2027. Monday, December 14. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
 - December 9 vote on the permit changes: the County posted no result for five days. Thursday, December 10. https://www.rockinghamcountyva.gov/972/Short-Term-Rentals
 - December 9 agenda posted: public hearing at 6 PM on the three permit changes. Friday, December 4. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989

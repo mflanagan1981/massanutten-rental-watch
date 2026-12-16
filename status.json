@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Tuesday, December 15, 2026, 6:55 AM Eastern",
-  "updated_date": "2026-12-15",
+  "updated": "Wednesday, December 16, 2026, 6:53 AM Eastern",
+  "updated_date": "2026-12-16",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -49,8 +49,8 @@
           "steps": [
             "Download the application from the county's Short-Term Rentals page.",
             "If the County's assessment record shows fewer bedrooms than your home has, apply first for a bedroom verification building permit (Residential Alteration or Remodel) with a floor plan; allow at least 15 business days. The County's Short-Term Rental Bedroom Verification Permit Process sheet lists what to send.",
-            "The form allows up to two guests per bedroom, plus four on public sewer. The Board said it would support protecting existing rentals if zoning changes later, so enter the occupancy you actually need, up to that limit.",
-            "Attach a site layout, a fire safety and evacuation plan with a diagram for each bedroom, proof of short-term rental liability insurance, and the $200 application fee.",
+            "The limit is two guests per bedroom plus four on public sewer. On a septic system it is two per bedroom, or what the Virginia Department of Health approves for your system. The Board said it would support protecting existing rentals if zoning changes later, so enter the occupancy you actually need, up to that limit.",
+            "Attach a site layout (the amended ordinance no longer asks for setbacks on it, though the County's checklist page still lists them), a fire safety and evacuation plan with a diagram for each bedroom, proof of short-term rental liability insurance, and the $200 application fee.",
             "The affidavit of compliance on that page is for renewing next year, not for this application.",
             "Apply early rather than waiting for April. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
           ],
@@ -91,18 +91,27 @@
           "side": "County",
           "date": "2027-04-01",
           "title": "Existing short-term rentals must apply for a county permit",
-          "detail": "Moved from December 31, 2026 to April 1, 2027. The County's Short Term Rentals page, updated December 14, 2026, says every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions say a complete application must be submitted by April 1, 2027. The Board acted on the change (OA26-1929) on December 9; the meeting minutes are not posted yet.",
+          "detail": "Moved from December 31, 2026 to April 1, 2027. The County's Short Term Rentals page, updated December 14, 2026, says every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions say a complete application must be submitted by April 1, 2027. The ordinance the County now posts reads that rentals operating at adoption \"have until April 1, 2027, to submit applications.\" The Board acted on the change (OA26-1929) on December 9; the meeting minutes are not posted yet.",
           "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
           "new": false
         }
       ],
       "findings": [
         {
+          "id": "county-ordinance-text-2026-12-14",
+          "side": "County",
+          "date": "2026-12-14",
+          "title": "County's posted ordinance now includes all three permit changes",
+          "detail": "On December 14 the County replaced the document titled Approved Short Term Rental Ordinance with the amended section 9-4 (OA26-1929). It gives rentals operating at adoption \"until April 1, 2027, to submit applications\"; limits septic homes to two guests per bedroom \"or as otherwise approved by the Virginia Department of Health\"; and drops setbacks from the site layout. Two guests per bedroom plus four on public sewer is unchanged. The text matches the version in the December 9 agenda packet, without the markup. Its adoption date and vote lines are still blank, and the December 9 minutes are not posted, so the vote itself is not yet on the County's website. The County's Frequently Asked Questions still give septic homes two guests per bedroom, and its Property Management Plan Checklist still lists setback distances.",
+          "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23172",
+          "new": true
+        },
+        {
           "id": "county-deadline-april-2027-2026-12-14",
           "side": "County",
           "date": "2026-12-14",
           "title": "County pages now say the permit deadline is April 1, 2027",
-          "detail": "On December 14 the County updated its Short Term Rentals page to say every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions to say operators \"must submit a complete application by April 1, 2027.\" This reflects the Board's December 9 action on OA26-1929. The other two changes in that amendment are not yet shown on the County's pages: the Frequently Asked Questions still give septic homes two guests per bedroom, without the wording on occupancy approved by the Virginia Department of Health, and the Property Management Plan Checklist still lists setback distances on the site layout. The meeting minutes and the updated ordinance text are not posted yet.",
+          "detail": "On December 14 the County updated its Short Term Rentals page to say every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions to say operators \"must submit a complete application by April 1, 2027.\" This reflects the Board's December 9 action on OA26-1929. Update: the County's posted ordinance, also replaced on December 14, now carries all three changes; see the newer entry. The Frequently Asked Questions and the Property Management Plan Checklist still show the old septic and setback wording, and the meeting minutes are not posted yet.",
           "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
           "new": true
         },
@@ -307,8 +316,8 @@
       "steps": [
         "Download the application from the county's Short-Term Rentals page.",
         "If the County's assessment record shows fewer bedrooms than your home has, apply first for a bedroom verification building permit (Residential Alteration or Remodel) with a floor plan; allow at least 15 business days. The County's Short-Term Rental Bedroom Verification Permit Process sheet lists what to send.",
-        "The form allows up to two guests per bedroom, plus four on public sewer. The Board said it would support protecting existing rentals if zoning changes later, so enter the occupancy you actually need, up to that limit.",
-        "Attach a site layout, a fire safety and evacuation plan with a diagram for each bedroom, proof of short-term rental liability insurance, and the $200 application fee.",
+        "The limit is two guests per bedroom plus four on public sewer. On a septic system it is two per bedroom, or what the Virginia Department of Health approves for your system. The Board said it would support protecting existing rentals if zoning changes later, so enter the occupancy you actually need, up to that limit.",
+        "Attach a site layout (the amended ordinance no longer asks for setbacks on it, though the County's checklist page still lists them), a fire safety and evacuation plan with a diagram for each bedroom, proof of short-term rental liability insurance, and the $200 application fee.",
         "The affidavit of compliance on that page is for renewing next year, not for this application.",
         "Apply early rather than waiting for April. Call the county's short-term rental administrator at (540) 564-3029 to confirm your application is complete, and ask for your approved use and occupancy in writing."
       ],
@@ -354,11 +363,20 @@
   ],
   "key_findings_last_30_days": [
     {
+      "id": "county-ordinance-text-2026-12-14",
+      "side": "County",
+      "date": "2026-12-14",
+      "title": "County's posted ordinance now includes all three permit changes",
+      "detail": "On December 14 the County replaced the document titled Approved Short Term Rental Ordinance with the amended section 9-4 (OA26-1929). It gives rentals operating at adoption \"until April 1, 2027, to submit applications\"; limits septic homes to two guests per bedroom \"or as otherwise approved by the Virginia Department of Health\"; and drops setbacks from the site layout. Two guests per bedroom plus four on public sewer is unchanged. The text matches the version in the December 9 agenda packet, without the markup. Its adoption date and vote lines are still blank, and the December 9 minutes are not posted, so the vote itself is not yet on the County's website. The County's Frequently Asked Questions still give septic homes two guests per bedroom, and its Property Management Plan Checklist still lists setback distances.",
+      "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23172",
+      "new": true
+    },
+    {
       "id": "county-deadline-april-2027-2026-12-14",
       "side": "County",
       "date": "2026-12-14",
       "title": "County pages now say the permit deadline is April 1, 2027",
-      "detail": "On December 14 the County updated its Short Term Rentals page to say every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions to say operators \"must submit a complete application by April 1, 2027.\" This reflects the Board's December 9 action on OA26-1929. The other two changes in that amendment are not yet shown on the County's pages: the Frequently Asked Questions still give septic homes two guests per bedroom, without the wording on occupancy approved by the Virginia Department of Health, and the Property Management Plan Checklist still lists setback distances on the site layout. The meeting minutes and the updated ordinance text are not posted yet.",
+      "detail": "On December 14 the County updated its Short Term Rentals page to say every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions to say operators \"must submit a complete application by April 1, 2027.\" This reflects the Board's December 9 action on OA26-1929. Update: the County's posted ordinance, also replaced on December 14, now carries all three changes; see the newer entry. The Frequently Asked Questions and the Property Management Plan Checklist still show the old septic and setback wording, and the meeting minutes are not posted yet.",
       "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
       "new": true
     },
@@ -515,7 +533,7 @@
       "side": "County",
       "date": "2027-04-01",
       "title": "Existing short-term rentals must apply for a county permit",
-      "detail": "Moved from December 31, 2026 to April 1, 2027. The County's Short Term Rentals page, updated December 14, 2026, says every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions say a complete application must be submitted by April 1, 2027. The Board acted on the change (OA26-1929) on December 9; the meeting minutes are not posted yet.",
+      "detail": "Moved from December 31, 2026 to April 1, 2027. The County's Short Term Rentals page, updated December 14, 2026, says every operator must obtain a permit \"by April 1, 2027\", and its Frequently Asked Questions say a complete application must be submitted by April 1, 2027. The ordinance the County now posts reads that rentals operating at adoption \"have until April 1, 2027, to submit applications.\" The Board acted on the change (OA26-1929) on December 9; the meeting minutes are not posted yet.",
       "link": "https://www.rockinghamcountyva.gov/972/Short-Term-Rentals",
       "new": false
     },
