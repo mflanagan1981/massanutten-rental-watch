@@ -1,15 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Wednesday, December 16, 2026, 6:53 AM Eastern.
+Updated Thursday, December 17, 2026, 6:55 AM Eastern.
 
 **1 new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-New:
-- County's posted ordinance now includes all three permit changes. Monday, December 14. https://www.rockinghamcountyva.gov/DocumentCenter/View/23172
-
-Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 28 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 27 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Found in the last 30 days:
 - County's posted ordinance now includes all three permit changes. Monday, December 14. https://www.rockinghamcountyva.gov/DocumentCenter/View/23172
@@ -30,11 +27,17 @@ Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 
 ## Massanutten covenants: Owners should shape the covenant rewrite
 
-Main action: Tell the association what you think of Covenants 1 and 19. Covenant 1 would ban outdoor fires without written approval. Covenant 19 adds new limits on activities, lighting, and quiet hours. Seven more sections were posted October 31, including Covenant 25 on assessments. No deadline is posted, so comments are still open. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
+New:
+- Covenant 26 posted: how the covenants could be changed; three sections restore original wording. Thursday, December 17. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
+
+Main action: Tell the association what you think of Covenants 1 and 19. Covenant 1 would ban outdoor fires without written approval. Covenant 19 adds new limits on activities, lighting, and quiet hours. Covenant 26, new on December 17, says how the covenants could be changed. No deadline is posted. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 
 Next 14 days and open deadlines:
 - Covenant Amendment Task Force. Thursday, December 17. https://www.massanuttenvillage.com/community-happenings-calendar
 - Covenant feedback deadline: not announced.
+
+Found in the last 30 days:
+- Covenant 26 posted: how the covenants could be changed; three sections restore original wording. Thursday, December 17. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/association.html
 
