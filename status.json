@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Thursday, December 17, 2026, 6:55 AM Eastern",
-  "updated_date": "2026-12-17",
+  "updated": "Friday, December 18, 2026, 6:53 AM Eastern",
+  "updated_date": "2026-12-18",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -98,13 +98,22 @@
       ],
       "findings": [
         {
+          "id": "county-acfr-lodging-tax-2026-12-17",
+          "side": "County",
+          "date": "2026-12-17",
+          "title": "County's audited annual report: lodging tax up 17 percent last fiscal year, credited mainly to two new hotels",
+          "detail": "On December 17 the County posted its audited Annual Comprehensive Financial Report for the fiscal year that ended June 30, 2026, which includes the months after the rental permit ordinance was adopted in December 2025. Lodging tax came to $2,995,150, up about 17 percent from $2,562,724 the year before: $1,198,060 to the general fund against a budget of $950,000, and $1,797,090 to the tourism fund against $1,425,000. The County says the tax beat its budget mainly because two new hotels opened during the year, and that \"changes affecting the short-term rental market also contributed to uncertainty in estimating taxable overnight stays.\" The totals match the figures already published in the County's budget book; the report confirms them as audited. Lodging tax figures are on pages 153, 154, 196, 199, and 218.",
+          "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23561",
+          "new": true
+        },
+        {
           "id": "county-ordinance-text-2026-12-14",
           "side": "County",
           "date": "2026-12-14",
           "title": "County's posted ordinance now includes all three permit changes",
           "detail": "On December 14 the County replaced the document titled Approved Short Term Rental Ordinance with the amended section 9-4 (OA26-1929). It gives rentals operating at adoption \"until April 1, 2027, to submit applications\"; limits septic homes to two guests per bedroom \"or as otherwise approved by the Virginia Department of Health\"; and drops setbacks from the site layout. Two guests per bedroom plus four on public sewer is unchanged. The text matches the version in the December 9 agenda packet, without the markup. Its adoption date and vote lines are still blank, and the December 9 minutes are not posted, so the vote itself is not yet on the County's website. The County's Frequently Asked Questions still give septic homes two guests per bedroom, and its Property Management Plan Checklist still lists setback distances.",
           "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23172",
-          "new": true
+          "new": false
         },
         {
           "id": "county-deadline-april-2027-2026-12-14",
@@ -244,15 +253,6 @@
       "more_actions": [],
       "coming_up": [
         {
-          "id": "association-taskforce-2026-12-17",
-          "side": "Association",
-          "date": "2026-12-17",
-          "title": "Covenant Amendment Task Force",
-          "detail": "Second task force meeting on the calendar, after November 19. Time and place not listed. The covenant page changed the morning of the meeting: Covenant 26 now has text, and Covenants 3, 6, and 31 restore original wording.",
-          "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
-          "new": false
-        },
-        {
           "id": "association-rules-2027-01-07",
           "side": "Association",
           "date": "2027-01-07",
@@ -278,9 +278,26 @@
           "detail": "Added from the public calendar.",
           "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
           "new": false
+        },
+        {
+          "id": "assoc-feedback-deadline",
+          "side": "Association",
+          "title": "Covenant feedback deadline",
+          "detail": "Not announced. Ask the association office.",
+          "link": "https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants",
+          "new": false
         }
       ],
       "findings": [
+        {
+          "id": "assoc-covenant-cleanup-2026-12-18",
+          "side": "Association",
+          "date": "2026-12-18",
+          "title": "Covenant page cleanup the day after the task force meeting; Covenants 1, 19, and 28 unchanged",
+          "detail": "Small edits were made overnight. In the proposed Covenant 3, the restored paragraph on reasonable approvals, inspections, and stop-work notices now names the association instead of \"the Committee,\" matching the rest of the proposal. A sentence that appeared twice in the original wording of Covenant 10 now appears once, section numbers were added to Covenants 6 and 26, and the labels on Covenants 19 and 16, 21, and 22 now read \"Original Language.\" No proposed wording changed on Covenants 1, 19, or 28, and no comment deadline is posted.",
+          "link": "https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants",
+          "new": true
+        },
         {
           "id": "assoc-covenant-26-posted-2026-12-17",
           "side": "Association",
@@ -375,6 +392,24 @@
   ],
   "key_findings_last_30_days": [
     {
+      "id": "assoc-covenant-cleanup-2026-12-18",
+      "side": "Association",
+      "date": "2026-12-18",
+      "title": "Covenant page cleanup the day after the task force meeting; Covenants 1, 19, and 28 unchanged",
+      "detail": "Small edits were made overnight. In the proposed Covenant 3, the restored paragraph on reasonable approvals, inspections, and stop-work notices now names the association instead of \"the Committee,\" matching the rest of the proposal. A sentence that appeared twice in the original wording of Covenant 10 now appears once, section numbers were added to Covenants 6 and 26, and the labels on Covenants 19 and 16, 21, and 22 now read \"Original Language.\" No proposed wording changed on Covenants 1, 19, or 28, and no comment deadline is posted.",
+      "link": "https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants",
+      "new": true
+    },
+    {
+      "id": "county-acfr-lodging-tax-2026-12-17",
+      "side": "County",
+      "date": "2026-12-17",
+      "title": "County's audited annual report: lodging tax up 17 percent last fiscal year, credited mainly to two new hotels",
+      "detail": "On December 17 the County posted its audited Annual Comprehensive Financial Report for the fiscal year that ended June 30, 2026, which includes the months after the rental permit ordinance was adopted in December 2025. Lodging tax came to $2,995,150, up about 17 percent from $2,562,724 the year before: $1,198,060 to the general fund against a budget of $950,000, and $1,797,090 to the tourism fund against $1,425,000. The County says the tax beat its budget mainly because two new hotels opened during the year, and that \"changes affecting the short-term rental market also contributed to uncertainty in estimating taxable overnight stays.\" The totals match the figures already published in the County's budget book; the report confirms them as audited. Lodging tax figures are on pages 153, 154, 196, 199, and 218.",
+      "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23561",
+      "new": true
+    },
+    {
       "id": "assoc-covenant-26-posted-2026-12-17",
       "side": "Association",
       "date": "2026-12-17",
@@ -390,7 +425,7 @@
       "title": "County's posted ordinance now includes all three permit changes",
       "detail": "On December 14 the County replaced the document titled Approved Short Term Rental Ordinance with the amended section 9-4 (OA26-1929). It gives rentals operating at adoption \"until April 1, 2027, to submit applications\"; limits septic homes to two guests per bedroom \"or as otherwise approved by the Virginia Department of Health\"; and drops setbacks from the site layout. Two guests per bedroom plus four on public sewer is unchanged. The text matches the version in the December 9 agenda packet, without the markup. Its adoption date and vote lines are still blank, and the December 9 minutes are not posted, so the vote itself is not yet on the County's website. The County's Frequently Asked Questions still give septic homes two guests per bedroom, and its Property Management Plan Checklist still lists setback distances.",
       "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23172",
-      "new": true
+      "new": false
     },
     {
       "id": "county-deadline-april-2027-2026-12-14",
@@ -501,15 +536,6 @@
     }
   ],
   "upcoming_meetings": [
-    {
-      "id": "association-taskforce-2026-12-17",
-      "side": "Association",
-      "date": "2026-12-17",
-      "title": "Covenant Amendment Task Force",
-      "detail": "Second task force meeting on the calendar, after November 19. Time and place not listed. The covenant page changed the morning of the meeting: Covenant 26 now has text, and Covenants 3, 6, and 31 restore original wording.",
-      "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
-      "new": false
-    },
     {
       "id": "association-rules-2027-01-07",
       "side": "Association",
