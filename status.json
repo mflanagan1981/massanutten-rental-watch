@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Friday, December 18, 2026, 6:53 AM Eastern",
-  "updated_date": "2026-12-18",
+  "updated": "Saturday, December 19, 2026, 6:52 AM Eastern",
+  "updated_date": "2026-12-19",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -305,7 +305,7 @@
           "title": "Covenant 26 posted: how the covenants could be changed; three sections restore original wording",
           "detail": "The proposed changes page was updated between December 16 and the morning of the December 17 task force meeting. Covenant 26, until now a heading with no text, would have the covenants renew every ten years unless changed or ended by a recorded document signed by the owners of a majority of the lots. It drops the original twenty-five-year opening term and does not say whether the majority is counted in each section, as the recorded covenants require today, or across all of Massanutten. Covenant 3 again promises that approvals will not be unreasonable, and restores the right to inspect construction. Covenant 6 setbacks now apply to any structure, as the recorded covenant already says. Covenant 31 keeps the original rule on conveying open space. Covenants 1, 19, and 28 are unchanged, and no comment deadline is posted.",
           "link": "https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants",
-          "new": true
+          "new": false
         }
       ]
     }
@@ -416,7 +416,7 @@
       "title": "Covenant 26 posted: how the covenants could be changed; three sections restore original wording",
       "detail": "The proposed changes page was updated between December 16 and the morning of the December 17 task force meeting. Covenant 26, until now a heading with no text, would have the covenants renew every ten years unless changed or ended by a recorded document signed by the owners of a majority of the lots. It drops the original twenty-five-year opening term and does not say whether the majority is counted in each section, as the recorded covenants require today, or across all of Massanutten. Covenant 3 again promises that approvals will not be unreasonable, and restores the right to inspect construction. Covenant 6 setbacks now apply to any structure, as the recorded covenant already says. Covenant 31 keeps the original rule on conveying open space. Covenants 1, 19, and 28 are unchanged, and no comment deadline is posted.",
       "link": "https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants",
-      "new": true
+      "new": false
     },
     {
       "id": "county-ordinance-text-2026-12-14",

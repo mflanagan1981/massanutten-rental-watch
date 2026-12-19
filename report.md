@@ -1,15 +1,12 @@
 # Massanutten Rental Watch: daily report
 
-Updated Friday, December 18, 2026, 6:53 AM Eastern.
+Updated Saturday, December 19, 2026, 6:52 AM Eastern.
 
-**2 new since yesterday.**
+**Nothing new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-New:
-- County's audited annual report: lodging tax up 17 percent last fiscal year, credited mainly to two new hotels. Thursday, December 17. https://www.rockinghamcountyva.gov/DocumentCenter/View/23561
-
-Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 26 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 25 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Found in the last 30 days:
 - County's audited annual report: lodging tax up 17 percent last fiscal year, credited mainly to two new hotels. Thursday, December 17. https://www.rockinghamcountyva.gov/DocumentCenter/View/23561
@@ -30,9 +27,6 @@ Found in the last 30 days:
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 
 ## Massanutten covenants: Owners should shape the covenant rewrite
-
-New:
-- Covenant page cleanup the day after the task force meeting; Covenants 1, 19, and 28 unchanged. Friday, December 18. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 
 Main action: Tell the association what you think of Covenants 1 and 19. Covenant 1 would ban outdoor fires without written approval. Covenant 19 adds new limits on activities, lighting, and quiet hours. Covenant 26, new on December 17, says how the covenants could be changed. No deadline is posted. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 
