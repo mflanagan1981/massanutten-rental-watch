@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Saturday, December 19, 2026, 6:52 AM Eastern",
-  "updated_date": "2026-12-19",
+  "updated": "Sunday, December 20, 2026, 6:52 AM Eastern",
+  "updated_date": "2026-12-20",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -104,7 +104,7 @@
           "title": "County's audited annual report: lodging tax up 17 percent last fiscal year, credited mainly to two new hotels",
           "detail": "On December 17 the County posted its audited Annual Comprehensive Financial Report for the fiscal year that ended June 30, 2026, which includes the months after the rental permit ordinance was adopted in December 2025. Lodging tax came to $2,995,150, up about 17 percent from $2,562,724 the year before: $1,198,060 to the general fund against a budget of $950,000, and $1,797,090 to the tourism fund against $1,425,000. The County says the tax beat its budget mainly because two new hotels opened during the year, and that \"changes affecting the short-term rental market also contributed to uncertainty in estimating taxable overnight stays.\" The totals match the figures already published in the County's budget book; the report confirms them as audited. Lodging tax figures are on pages 153, 154, 196, 199, and 218.",
           "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23561",
-          "new": true
+          "new": false
         },
         {
           "id": "county-ordinance-text-2026-12-14",
@@ -212,15 +212,6 @@
           "detail": "The reposted notice says the Board of Supervisors and the Planning Commission meet jointly Tuesday, December 1, 3 to 5 PM, in the Community Development Community Room, entrance C, 20 East Gay Street, Harrisonburg, to discuss the short-term rental zoning ordinance amendment. The earlier notice was taken down. County offices are closed November 25 through 27 for Thanksgiving.",
           "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
           "new": false
-        },
-        {
-          "id": "county-joint-ws-notice-2026-12-01",
-          "side": "County",
-          "date": "2026-11-18",
-          "title": "County notice: the December 1 rental session is a joint Board and Planning Commission work session",
-          "detail": "The county's notice says the Board of Supervisors and the Planning Commission will meet jointly to discuss short-term rentals on Tuesday, December 1 from 3 to 5 PM in the Community Development Community Room, entrance C, Rockingham County Administration Center, 20 East Gay Street, Harrisonburg. The county reposted the notice on November 24. No agenda or materials are posted yet. Work sessions usually take no public comment, so writing beforehand is the way to be heard.",
-          "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
-          "new": false
         }
       ]
     },
@@ -296,7 +287,7 @@
           "title": "Covenant page cleanup the day after the task force meeting; Covenants 1, 19, and 28 unchanged",
           "detail": "Small edits were made overnight. In the proposed Covenant 3, the restored paragraph on reasonable approvals, inspections, and stop-work notices now names the association instead of \"the Committee,\" matching the rest of the proposal. A sentence that appeared twice in the original wording of Covenant 10 now appears once, section numbers were added to Covenants 6 and 26, and the labels on Covenants 19 and 16, 21, and 22 now read \"Original Language.\" No proposed wording changed on Covenants 1, 19, or 28, and no comment deadline is posted.",
           "link": "https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants",
-          "new": true
+          "new": false
         },
         {
           "id": "assoc-covenant-26-posted-2026-12-17",
@@ -398,7 +389,7 @@
       "title": "Covenant page cleanup the day after the task force meeting; Covenants 1, 19, and 28 unchanged",
       "detail": "Small edits were made overnight. In the proposed Covenant 3, the restored paragraph on reasonable approvals, inspections, and stop-work notices now names the association instead of \"the Committee,\" matching the rest of the proposal. A sentence that appeared twice in the original wording of Covenant 10 now appears once, section numbers were added to Covenants 6 and 26, and the labels on Covenants 19 and 16, 21, and 22 now read \"Original Language.\" No proposed wording changed on Covenants 1, 19, or 28, and no comment deadline is posted.",
       "link": "https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants",
-      "new": true
+      "new": false
     },
     {
       "id": "county-acfr-lodging-tax-2026-12-17",
@@ -407,7 +398,7 @@
       "title": "County's audited annual report: lodging tax up 17 percent last fiscal year, credited mainly to two new hotels",
       "detail": "On December 17 the County posted its audited Annual Comprehensive Financial Report for the fiscal year that ended June 30, 2026, which includes the months after the rental permit ordinance was adopted in December 2025. Lodging tax came to $2,995,150, up about 17 percent from $2,562,724 the year before: $1,198,060 to the general fund against a budget of $950,000, and $1,797,090 to the tourism fund against $1,425,000. The County says the tax beat its budget mainly because two new hotels opened during the year, and that \"changes affecting the short-term rental market also contributed to uncertainty in estimating taxable overnight stays.\" The totals match the figures already published in the County's budget book; the report confirms them as audited. Lodging tax figures are on pages 153, 154, 196, 199, and 218.",
       "link": "https://www.rockinghamcountyva.gov/DocumentCenter/View/23561",
-      "new": true
+      "new": false
     },
     {
       "id": "assoc-covenant-26-posted-2026-12-17",
@@ -522,15 +513,6 @@
       "date": "2026-11-24",
       "title": "County reposted the December 1 notice: the session is on the rental zoning amendment",
       "detail": "The reposted notice says the Board of Supervisors and the Planning Commission meet jointly Tuesday, December 1, 3 to 5 PM, in the Community Development Community Room, entrance C, 20 East Gay Street, Harrisonburg, to discuss the short-term rental zoning ordinance amendment. The earlier notice was taken down. County offices are closed November 25 through 27 for Thanksgiving.",
-      "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
-      "new": false
-    },
-    {
-      "id": "county-joint-ws-notice-2026-12-01",
-      "side": "County",
-      "date": "2026-11-18",
-      "title": "County notice: the December 1 rental session is a joint Board and Planning Commission work session",
-      "detail": "The county's notice says the Board of Supervisors and the Planning Commission will meet jointly to discuss short-term rentals on Tuesday, December 1 from 3 to 5 PM in the Community Development Community Room, entrance C, Rockingham County Administration Center, 20 East Gay Street, Harrisonburg. The county reposted the notice on November 24. No agenda or materials are posted yet. Work sessions usually take no public comment, so writing beforehand is the way to be heard.",
       "link": "https://www.rockinghamcountyva.gov/CivicAlerts.aspx?aid=739",
       "new": false
     }
