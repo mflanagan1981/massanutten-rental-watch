@@ -1,12 +1,18 @@
 # Massanutten Rental Watch: daily report
 
-Updated Monday, December 21, 2026, 6:52 AM Eastern.
+Updated Tuesday, December 22, 2026, 6:52 AM Eastern.
 
-**Nothing new since yesterday.**
+**1 new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 23 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+New:
+- Planning Commission. Tuesday, January 5, 6:00 PM. https://www.rockinghamcountyva.gov/Calendar.aspx?EID=13474
+
+Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 22 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+
+Next 14 days and open deadlines:
+- Planning Commission. Tuesday, January 5, 6:00 PM. https://www.rockinghamcountyva.gov/Calendar.aspx?EID=13474
 
 Found in the last 30 days:
 - County's audited annual report: lodging tax up 17 percent last fiscal year, credited mainly to two new hotels. Thursday, December 17. https://www.rockinghamcountyva.gov/DocumentCenter/View/23561
