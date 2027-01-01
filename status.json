@@ -1,7 +1,7 @@
 {
   "title": "Massanutten Rental Watch",
-  "updated": "Thursday, December 31, 2026, 6:54 AM Eastern",
-  "updated_date": "2026-12-31",
+  "updated": "Friday, January 1, 2027, 6:53 AM Eastern",
+  "updated_date": "2027-01-01",
   "about": "Short-term rental news for Massanutten owners from public county and association records.",
   "signup": {
     "label": "Join the owners' email list",
@@ -255,12 +255,13 @@
           "new": false
         },
         {
-          "id": "assoc-feedback-deadline",
+          "id": "association-firewise-2027-02-09",
           "side": "Association",
-          "title": "Covenant feedback deadline",
-          "detail": "Not announced. Ask the association office.",
-          "link": "https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants",
-          "new": false
+          "date": "2027-02-09",
+          "title": "Firewise meeting",
+          "detail": "Wildfire safety group; relevant to Covenant 1. Time and place not listed.",
+          "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
+          "new": true
         }
       ],
       "findings": [
@@ -522,6 +523,24 @@
       "detail": "Added from the public calendar.",
       "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
       "new": false
+    },
+    {
+      "id": "association-firewise-2027-02-09",
+      "side": "Association",
+      "date": "2027-02-09",
+      "title": "Firewise meeting",
+      "detail": "Wildfire safety group; relevant to Covenant 1. Time and place not listed.",
+      "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
+      "new": true
+    },
+    {
+      "id": "association-taskforce-2027-02-18",
+      "side": "Association",
+      "date": "2027-02-18",
+      "title": "Covenant Amendment Task Force",
+      "detail": "Newly on the public calendar as of January 1, when it began showing February. It follows the January 21 meeting. Time and place not listed.",
+      "link": "https://www.massanuttenvillage.com/community-happenings-calendar",
+      "new": true
     }
   ],
   "deadlines": [
