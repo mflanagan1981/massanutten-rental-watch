@@ -1,15 +1,15 @@
 # Massanutten Rental Watch: daily report
 
-Updated Friday, January 1, 2027, 6:53 AM Eastern.
+Updated Saturday, January 2, 2027, 6:52 AM Eastern.
 
-**2 new since yesterday.**
+**Nothing new since yesterday.**
 
 ## Rockingham County: Work with rental owners, in public
 
-Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 12 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
+Main action: Ask the supervisors to keep working with rental owners, in public. Write before Wed Jan 13, in 11 days. The County is letting the permit ordinance work for about a year before revisiting zoning. A short note before the January 13 Board meeting asks it to keep owners at the table while it gathers data. https://www.rockinghamcountyva.gov/172/Board-of-Supervisors
 
 Next 14 days and open deadlines:
-- Planning Commission. Tuesday, January 5, 6:00 PM. https://www.rockinghamcountyva.gov/Calendar.aspx?EID=13474
+- Planning Commission. Tuesday, January 5, 6:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_01052027-991
 - Board of Supervisors. Wednesday, January 13, 3:00 PM. https://www.rockinghamcountyva.gov/AgendaCenter
 
 Found in the last 30 days:
@@ -20,22 +20,16 @@ Found in the last 30 days:
 - December 9 agenda posted: public hearing at 6 PM on the three permit changes. Friday, December 4. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
 - County posted how to verify bedroom counts before a rental permit. Friday, December 4. https://www.rockinghamcountyva.gov/DocumentCenter/View/23546/Short-Term-Rental-Remodel-Process
 - 119 county rental permits approved, 35 under review, 80 awaiting review. Monday, November 30. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
-- Board and Planning Commission put the rental zoning changes on hold. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
-- Three permit changes go to a public hearing December 9, including an April 1 deadline. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
-- Board supports protecting existing rentals if zoning changes later, tied to a building permit; campgrounds of one site. Tuesday, December 1. https://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12092026-989
 
 Page: https://mflanagan1981.github.io/massanutten-rental-watch/county.html
 
 ## Massanutten covenants: Owners should shape the covenant rewrite
 
-New:
-- Firewise meeting. Tuesday, February 9. https://www.massanuttenvillage.com/community-happenings-calendar
-- Covenant Amendment Task Force. Thursday, February 18. https://www.massanuttenvillage.com/community-happenings-calendar
-
 Main action: Tell the association what you think of Covenants 1 and 19. Covenant 1 would ban outdoor fires without written approval. Covenant 19 adds new limits on activities, lighting, and quiet hours. Covenant 26, new on December 17, says how the covenants could be changed. No deadline is posted. https://www.massanuttenvillage.com/proposed-changes-to-mpoa-covenants
 
 Next 14 days and open deadlines:
 - Rules Committee. Thursday, January 7. https://www.massanuttenvillage.com/community-happenings-calendar
+- Association Board of Directors. Saturday, January 16. https://www.massanuttenvillage.com/community-happenings-calendar
 - Covenant feedback deadline: not announced.
 
 Found in the last 30 days:
